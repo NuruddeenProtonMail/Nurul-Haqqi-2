@@ -360,10 +360,10 @@ const T={
   ha:{index:'Fihirisa',chant:'Da’ira',read:'Karatu',play:'Fara',pause:'Tsaya',cont:'Ci gaba',verse:'baiti',font:'Rubutu',size:'Girma',lh:'Tazara',bg:'Launi',lang:'Harshe',speed:'Gudu',prev:'Baya',next:'Gaba'}
 };
 
-let S={bg:'manuscript',font:'Bouazzi Maghribi',pattern:'moroccan',size:28,lh:2.2,speed:3,at:null,lang:'en'};
+let S={bg:'dusk',font:'Lateef',pattern:'none',size:42,lh:1.6,speed:3,at:null,lang:'en'};
 try{
   const saved=JSON.parse(localStorage.getItem(KEY));
-  if(saved){Object.assign(S,saved);if(!saved.fontV)S.font='Bouazzi Maghribi';}
+  if(saved){Object.assign(S,saved);if(!saved.fontV)S.font='Lateef';}
   S.fontV=1;
 }catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
@@ -500,7 +500,7 @@ function renderMenu(){
     <div class="m-row">
       <div class="m-lbl">${ICO.lh}<span>${t('lh')}</span></div>
       <div class="m-range">
-        <input type="range" data-r="lh" min="1.6" max="3.0" step="0.1" value="${S.lh}">
+        <input type="range" data-r="lh" min="0.5" max="3.0" step="0.1" value="${S.lh}">
         <span class="m-val" id="v-lh">${Number(S.lh).toFixed(1)}</span>
       </div>
     </div>`;
@@ -550,7 +550,7 @@ function stop(){
 }
 
 function step(x){
-  acc+=(x-(last||x))/1000*S.speed*8;
+  acc+=(x-(last||x))/1000*S.speed*12;
   last=x;
   if(acc>=1){scrollBy(0,Math.floor(acc));acc%=1}
   updateProgress();
