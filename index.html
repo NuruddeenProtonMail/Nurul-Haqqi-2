@@ -306,7 +306,8 @@ body.playing #menu-btn,body.playing #prog-pct{opacity:.35;transition:opacity .35
 .l-first{font-size:22px!important;line-height:1.8!important;opacity:1}
 .l-badge{font-size:24px!important;min-width:64px;min-height:64px}
 header small,main small,.frame small{font-size:19px;opacity:.95}
-h1{font-size:24px!important}
+h1{font-size:var(--size)!important}
+.l-title,.l-first{font-size:var(--size)!important}
 </style>
 </head>
 <body>
@@ -360,7 +361,7 @@ const T={
   ha:{index:'Fihirisa',chant:'Da’ira',read:'Karatu',play:'Fara',pause:'Tsaya',cont:'Ci gaba',verse:'baiti',font:'Rubutu',size:'Girma',lh:'Tazara',bg:'Launi',lang:'Harshe',speed:'Gudu',prev:'Baya',next:'Gaba'}
 };
 
-let S={bg:'dusk',font:'Lateef',pattern:'none',size:42,lh:1.6,speed:3,at:null,lang:'en'};
+let S={bg:'manuscript',font:'Lateef',pattern:'none',size:42,lh:1.6,speed:3,at:null,lang:'en'};
 try{
   const saved=JSON.parse(localStorage.getItem(KEY));
   if(saved){Object.assign(S,saved);if(!saved.fontV)S.font='Lateef';}
