@@ -1,17 +1,16 @@
-const C='nur-v1';
-async function keep(c,u){try{const r=await fetch(u,{mode:'cors'});if(r.ok){await c.put(u,r.clone());return r}}catch(e){}}
-self.addEventListener('install',e=>{e.waitUntil((async()=>{
- const c=await caches.open(C);await c.addAll(['./']);
- const l=await (await caches.open(C)).match('./');
- const m=(await l.text()).match(/https:\/\/fonts\.googleapis\.com\/css2[^"]+/);
- if(m){const r=await keep(c,m[0]);if(r){const urls=(await r.text()).match(/https:\/\/fonts\.gstatic\.com[^)]+/g)||[];await Promise.all(urls.map(u=>keep(c,u)))}}
- await self.skipWaiting();
-})())});
-self.addEventListener('activate',e=>e.waitUntil(clients.claim()));
-self.addEventListener('fetch',e=>{const q=e.request;if(q.method!='GET')return;
- e.respondWith((async()=>{const c=await caches.open(C);
-  if(q.mode=='navigate'){try{const r=await fetch(q);if(r.ok)c.put('./',r.clone());return r}catch(x){return (await c.match('./'))||Response.error()}}
-  const hit=await c.match(q.url);if(hit)return hit;
-  const r=await fetch(q);if(/fonts\.(gstatic|googleapis)/.test(q.url)&&r.ok)c.put(q.url,r.clone());return r;
- })());
+const C='nur-v2';
+const FILES=['./','index.html','manifest.json','icon-180.png','icon-192.png','icon-512.png'];
+self.addEventListener('install',e=>e.waitUntil(caches.open(C)
+ .then(c=>c.addAll(FILES.map(u=>new Request(u,{cache:'reload'}))))
+ .then(()=>self.skipWaiting())));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys()
+ .then(k=>Promise.all(k.filter(n=>n.startsWith('nur-')&&n!==C).map(n=>caches.delete(n))))
+ .then(()=>clients.claim())));
+// Saved copy first (instant, works offline); refresh it quietly when online
+self.addEventListener('fetch',e=>{const q=e.request;
+ if(q.method!=='GET'||!q.url.startsWith(registration.scope))return;
+ const net=fetch(q.url,{cache:'no-cache'}).then(async r=>{
+  if(r.ok&&!r.redirected)await (await caches.open(C)).put(q.url.split('?')[0],r.clone());return r});
+ e.waitUntil(net.catch(()=>{}));
+ e.respondWith(caches.open(C).then(c=>c.match(q,{ignoreSearch:true})).then(h=>h||net));
 });
