@@ -1,115 +1,555 @@
 <!doctype html>
-<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<html lang="ar" dir="rtl" data-bg="manuscript">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="نور الحق"><meta name="theme-color" content="#f6f0e1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="نور الحق">
+<meta name="theme-color" content="#f6f0e1">
 <title>نُورُ الْحَقِّ</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alkalami&family=Amiri&family=Harmattan&family=Scheherazade+New&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alkalami&family=Amiri&family=Harmattan&family=Maghrebi+Mabsut&family=Scheherazade+New&display=swap">
 <style>
-:root{--bg:#f6f0e1;--ink:#1d1812;--mark:#9c2f22;--card:#fffaf0;--font:Alkalami;--size:28px;--lh:2.2}
-[data-bg=teal]{--bg:#0b4f5c;--ink:#f6efd9;--mark:#e3bd62;--card:#10606e}
-[data-bg=night]{--bg:#000;--ink:#f3ecdd;--mark:#e0765f;--card:#171412}
-[data-bg=indigo]{--bg:#171d45;--ink:#f4ecd8;--mark:#e6bc55;--card:#232b5e}
-[data-bg=green]{--bg:#0e3b2e;--ink:#f5efdc;--mark:#dfb95a;--card:#164b3b}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font),serif;text-align:center;padding:env(safe-area-inset-top) 0 calc(110px + env(safe-area-inset-bottom))}
-body:before{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;background:var(--mark);opacity:var(--po,.12);display:none}
-body[data-pat=quad]:before{display:block;-webkit-mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2280%22%20height%3D%2280%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222%22%3E%3Cpath%20id%3D%22q%22%20d%3D%22M28%2016a12%2012%200%200124%200q0%2012%2012%2012a12%2012%200%20010%2024q-12%200-12%2012a12%2012%200%2001-24%200q0-12-12-12a12%2012%200%20010-24q12%200%2012-12z%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%220%22%20r%3D%224%22/%3E%3Ccircle%20cx%3D%2280%22%20cy%3D%220%22%20r%3D%224%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%2280%22%20r%3D%224%22/%3E%3Ccircle%20cx%3D%2280%22%20cy%3D%2280%22%20r%3D%224%22/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2280%22%20height%3D%2280%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222%22%3E%3Cpath%20id%3D%22q%22%20d%3D%22M28%2016a12%2012%200%200124%200q0%2012%2012%2012a12%2012%200%20010%2024q-12%200-12%2012a12%2012%200%2001-24%200q0-12-12-12a12%2012%200%20010-24q12%200%2012-12z%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%220%22%20r%3D%224%22/%3E%3Ccircle%20cx%3D%2280%22%20cy%3D%220%22%20r%3D%224%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%2280%22%20r%3D%224%22/%3E%3Ccircle%20cx%3D%2280%22%20cy%3D%2280%22%20r%3D%224%22/%3E%3C/svg%3E")}
-body[data-pat=rose]:before{display:block;-webkit-mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2296%22%20height%3D%2296%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.5%22%3E%3Cpath%20transform%3D%22rotate%280%2048%2048%29%22%20d%3D%22M48%2044Q40%2032%2048%2022Q56%2032%2048%2044%22/%3E%3Cpath%20transform%3D%22rotate%2845%2048%2048%29%22%20d%3D%22M48%2044Q40%2032%2048%2022Q56%2032%2048%2044%22/%3E%3Cpath%20transform%3D%22rotate%2890%2048%2048%29%22%20d%3D%22M48%2044Q40%2032%2048%2022Q56%2032%2048%2044%22/%3E%3Cpath%20transform%3D%22rotate%28135%2048%2048%29%22%20d%3D%22M48%2044Q40%2032%2048%2022Q56%2032%2048%2044%22/%3E%3Cpath%20transform%3D%22rotate%28180%2048%2048%29%22%20d%3D%22M48%2044Q40%2032%2048%2022Q56%2032%2048%2044%22/%3E%3Cpath%20transform%3D%22rotate%28225%2048%2048%29%22%20d%3D%22M48%2044Q40%2032%2048%2022Q56%2032%2048%2044%22/%3E%3Cpath%20transform%3D%22rotate%28270%2048%2048%29%22%20d%3D%22M48%2044Q40%2032%2048%2022Q56%2032%2048%2044%22/%3E%3Cpath%20transform%3D%22rotate%28315%2048%2048%29%22%20d%3D%22M48%2044Q40%2032%2048%2022Q56%2032%2048%2044%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%220%22%20r%3D%2222%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%2296%22%20r%3D%2222%22/%3E%3Ccircle%20cx%3D%2296%22%20cy%3D%220%22%20r%3D%2222%22/%3E%3Ccircle%20cx%3D%2296%22%20cy%3D%2296%22%20r%3D%2222%22/%3E%3Ccircle%20cx%3D%2248%22%20cy%3D%2248%22%20r%3D%224%22/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2296%22%20height%3D%2296%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.5%22%3E%3Cpath%20transform%3D%22rotate%280%2048%2048%29%22%20d%3D%22M48%2044Q40%2032%2048%2022Q56%2032%2048%2044%22/%3E%3Cpath%20transform%3D%22rotate%2845%2048%2048%29%22%20d%3D%22M48%2044Q40%2032%2048%2022Q56%2032%2048%2044%22/%3E%3Cpath%20transform%3D%22rotate%2890%2048%2048%29%22%20d%3D%22M48%2044Q40%2032%2048%2022Q56%2032%2048%2044%22/%3E%3Cpath%20transform%3D%22rotate%28135%2048%2048%29%22%20d%3D%22M48%2044Q40%2032%2048%2022Q56%2032%2048%2044%22/%3E%3Cpath%20transform%3D%22rotate%28180%2048%2048%29%22%20d%3D%22M48%2044Q40%2032%2048%2022Q56%2032%2048%2044%22/%3E%3Cpath%20transform%3D%22rotate%28225%2048%2048%29%22%20d%3D%22M48%2044Q40%2032%2048%2022Q56%2032%2048%2044%22/%3E%3Cpath%20transform%3D%22rotate%28270%2048%2048%29%22%20d%3D%22M48%2044Q40%2032%2048%2022Q56%2032%2048%2044%22/%3E%3Cpath%20transform%3D%22rotate%28315%2048%2048%29%22%20d%3D%22M48%2044Q40%2032%2048%2022Q56%2032%2048%2044%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%220%22%20r%3D%2222%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%2296%22%20r%3D%2222%22/%3E%3Ccircle%20cx%3D%2296%22%20cy%3D%220%22%20r%3D%2222%22/%3E%3Ccircle%20cx%3D%2296%22%20cy%3D%2296%22%20r%3D%2222%22/%3E%3Ccircle%20cx%3D%2248%22%20cy%3D%2248%22%20r%3D%224%22/%3E%3C/svg%3E")}
-body[data-pat=star]:before{display:block;-webkit-mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.5%22%3E%3Cpath%20d%3D%22M18%2018h28v28H18zM32%2012l20%2020-20%2020-20-20zM0%2032h12M52%2032h12M32%200v12M32%2052v12%22/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.5%22%3E%3Cpath%20d%3D%22M18%2018h28v28H18zM32%2012l20%2020-20%2020-20-20zM0%2032h12M52%2032h12M32%200v12M32%2052v12%22/%3E%3C/svg%3E")}
-[data-bg=royal]{--bg:#14294f;--ink:#f6efda;--mark:#e3bd62;--card:#1d3763}
-[data-bg=dusk]{--bg:#33496b;--ink:#fbf2dd;--mark:#f5d9a8;--card:#3f5878}
-[data-bg=ivory]{--bg:#fbf3e3;--ink:#24180f;--mark:#a8481f;--card:#fffaf0}
-[data-bg=snow]{--bg:#fff;--ink:#141414;--mark:#7a1f2b;--card:#f5f5f5}
-body[data-pat=curve]:before{display:block;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23e3bd62%22%20stroke-width%3D%222%22%3E%3Ccircle%20cx%3D%220%22%20cy%3D%220%22%20r%3D%2230%22/%3E%3Ccircle%20cx%3D%2264%22%20cy%3D%220%22%20r%3D%2230%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%2264%22%20r%3D%2230%22/%3E%3Ccircle%20cx%3D%2264%22%20cy%3D%2264%22%20r%3D%2230%22/%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2218%22/%3E%3Cpath%20d%3D%22M32%208l6%2012-6%206-6-6zM32%2056l6-12-6-6-6%206zM8%2032l12-6%206%206-6%206zM56%2032l-12-6-6%206%206%206z%22/%3E%3C/g%3E%3Cpath%20transform%3D%22rotate%280.0%2032%2032%29%22%20d%3D%22M32%2029.4Q27.84%2022.9%2032%2019Q36.16%2022.9%2032%2029.4Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%2890.0%2032%2032%29%22%20d%3D%22M32%2029.4Q27.84%2022.9%2032%2019Q36.16%2022.9%2032%2029.4Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%28180.0%2032%2032%29%22%20d%3D%22M32%2029.4Q27.84%2022.9%2032%2019Q36.16%2022.9%2032%2029.4Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%28270.0%2032%2032%29%22%20d%3D%22M32%2029.4Q27.84%2022.9%2032%2019Q36.16%2022.9%2032%2029.4Z%22%20fill%3D%22%23e3bd62%22/%3E%3C/svg%3E")}
-body[data-pat=flora]:before{display:block;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2296%22%20height%3D%2296%22%20viewBox%3D%220%200%2096%2096%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23e3bd62%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M48%2014C70%202%2094%2026%2082%2048C94%2070%2070%2094%2048%2082C26%2094%202%2070%2014%2048C2%2026%2026%202%2048%2014Z%22/%3E%3Cpath%20d%3D%22M14%2014q14-2%2012%2010q-8%202-7-5M82%2014q-14-2-12%2010q8%202%207-5M14%2082q14%202%2012-10q-8-2-7%205M82%2082q-14%202-12-10q8-2%207%205%22/%3E%3C/g%3E%3Cpath%20transform%3D%22rotate%280.0%2048%2048%29%22%20d%3D%22M48%2043.0Q40.5%2030.5%2048%2023Q55.5%2030.5%2048%2043.0Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%2845.0%2048%2048%29%22%20d%3D%22M48%2043.0Q40.5%2030.5%2048%2023Q55.5%2030.5%2048%2043.0Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%2890.0%2048%2048%29%22%20d%3D%22M48%2043.0Q40.5%2030.5%2048%2023Q55.5%2030.5%2048%2043.0Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%28135.0%2048%2048%29%22%20d%3D%22M48%2043.0Q40.5%2030.5%2048%2023Q55.5%2030.5%2048%2043.0Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%28180.0%2048%2048%29%22%20d%3D%22M48%2043.0Q40.5%2030.5%2048%2023Q55.5%2030.5%2048%2043.0Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%28225.0%2048%2048%29%22%20d%3D%22M48%2043.0Q40.5%2030.5%2048%2023Q55.5%2030.5%2048%2043.0Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%28270.0%2048%2048%29%22%20d%3D%22M48%2043.0Q40.5%2030.5%2048%2023Q55.5%2030.5%2048%2043.0Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%28315.0%2048%2048%29%22%20d%3D%22M48%2043.0Q40.5%2030.5%2048%2023Q55.5%2030.5%2048%2043.0Z%22%20fill%3D%22%23e3bd62%22/%3E%3Ccircle%20cx%3D%2248%22%20cy%3D%2248%22%20r%3D%224%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%280.0%200%200%29%22%20d%3D%22M0%20-2.6Q-4.16%20-9.1%200%20-13Q4.16%20-9.1%200%20-2.6Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%2845.0%200%200%29%22%20d%3D%22M0%20-2.6Q-4.16%20-9.1%200%20-13Q4.16%20-9.1%200%20-2.6Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%2890.0%200%200%29%22%20d%3D%22M0%20-2.6Q-4.16%20-9.1%200%20-13Q4.16%20-9.1%200%20-2.6Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%28135.0%200%200%29%22%20d%3D%22M0%20-2.6Q-4.16%20-9.1%200%20-13Q4.16%20-9.1%200%20-2.6Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%28180.0%200%200%29%22%20d%3D%22M0%20-2.6Q-4.16%20-9.1%200%20-13Q4.16%20-9.1%200%20-2.6Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%28225.0%200%200%29%22%20d%3D%22M0%20-2.6Q-4.16%20-9.1%200%20-13Q4.16%20-9.1%200%20-2.6Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%28270.0%200%200%29%22%20d%3D%22M0%20-2.6Q-4.16%20-9.1%200%20-13Q4.16%20-9.1%200%20-2.6Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%28315.0%200%200%29%22%20d%3D%22M0%20-2.6Q-4.16%20-9.1%200%20-13Q4.16%20-9.1%200%20-2.6Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%280.0%2096%200%29%22%20d%3D%22M96%20-2.6Q91.84%20-9.1%2096%20-13Q100.16%20-9.1%2096%20-2.6Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%2845.0%2096%200%29%22%20d%3D%22M96%20-2.6Q91.84%20-9.1%2096%20-13Q100.16%20-9.1%2096%20-2.6Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%2890.0%2096%200%29%22%20d%3D%22M96%20-2.6Q91.84%20-9.1%2096%20-13Q100.16%20-9.1%2096%20-2.6Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%28135.0%2096%200%29%22%20d%3D%22M96%20-2.6Q91.84%20-9.1%2096%20-13Q100.16%20-9.1%2096%20-2.6Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%28180.0%2096%200%29%22%20d%3D%22M96%20-2.6Q91.84%20-9.1%2096%20-13Q100.16%20-9.1%2096%20-2.6Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%28225.0%2096%200%29%22%20d%3D%22M96%20-2.6Q91.84%20-9.1%2096%20-13Q100.16%20-9.1%2096%20-2.6Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%28270.0%2096%200%29%22%20d%3D%22M96%20-2.6Q91.84%20-9.1%2096%20-13Q100.16%20-9.1%2096%20-2.6Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%28315.0%2096%200%29%22%20d%3D%22M96%20-2.6Q91.84%20-9.1%2096%20-13Q100.16%20-9.1%2096%20-2.6Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%280.0%200%2096%29%22%20d%3D%22M0%2093.4Q-4.16%2086.9%200%2083Q4.16%2086.9%200%2093.4Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%2845.0%200%2096%29%22%20d%3D%22M0%2093.4Q-4.16%2086.9%200%2083Q4.16%2086.9%200%2093.4Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%2890.0%200%2096%29%22%20d%3D%22M0%2093.4Q-4.16%2086.9%200%2083Q4.16%2086.9%200%2093.4Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%28135.0%200%2096%29%22%20d%3D%22M0%2093.4Q-4.16%2086.9%200%2083Q4.16%2086.9%200%2093.4Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%28180.0%200%2096%29%22%20d%3D%22M0%2093.4Q-4.16%2086.9%200%2083Q4.16%2086.9%200%2093.4Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%28225.0%200%2096%29%22%20d%3D%22M0%2093.4Q-4.16%2086.9%200%2083Q4.16%2086.9%200%2093.4Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%28270.0%200%2096%29%22%20d%3D%22M0%2093.4Q-4.16%2086.9%200%2083Q4.16%2086.9%200%2093.4Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%28315.0%200%2096%29%22%20d%3D%22M0%2093.4Q-4.16%2086.9%200%2083Q4.16%2086.9%200%2093.4Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%280.0%2096%2096%29%22%20d%3D%22M96%2093.4Q91.84%2086.9%2096%2083Q100.16%2086.9%2096%2093.4Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%2845.0%2096%2096%29%22%20d%3D%22M96%2093.4Q91.84%2086.9%2096%2083Q100.16%2086.9%2096%2093.4Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%2890.0%2096%2096%29%22%20d%3D%22M96%2093.4Q91.84%2086.9%2096%2083Q100.16%2086.9%2096%2093.4Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%28135.0%2096%2096%29%22%20d%3D%22M96%2093.4Q91.84%2086.9%2096%2083Q100.16%2086.9%2096%2093.4Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%28180.0%2096%2096%29%22%20d%3D%22M96%2093.4Q91.84%2086.9%2096%2083Q100.16%2086.9%2096%2093.4Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%28225.0%2096%2096%29%22%20d%3D%22M96%2093.4Q91.84%2086.9%2096%2083Q100.16%2086.9%2096%2093.4Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%28270.0%2096%2096%29%22%20d%3D%22M96%2093.4Q91.84%2086.9%2096%2083Q100.16%2086.9%2096%2093.4Z%22%20fill%3D%22%23e3bd62%22/%3E%3Cpath%20transform%3D%22rotate%28315.0%2096%2096%29%22%20d%3D%22M96%2093.4Q91.84%2086.9%2096%2083Q100.16%2086.9%2096%2093.4Z%22%20fill%3D%22%23e3bd62%22/%3E%3C/svg%3E")}
-body[data-pat=rosette]:before{display:block;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2280%22%20height%3D%2280%22%20viewBox%3D%220%200%2080%2080%22%3E%3Cpath%20transform%3D%22rotate%280.0%2020%2020%29%22%20d%3D%22M20%2016.4Q12.8%207.4%2020%202Q27.2%207.4%2020%2016.4Z%22%20fill%3D%22%23f5d9a8%22/%3E%3Cpath%20transform%3D%22rotate%2845.0%2020%2020%29%22%20d%3D%22M20%2016.4Q12.8%207.4%2020%202Q27.2%207.4%2020%2016.4Z%22%20fill%3D%22%23f5d9a8%22/%3E%3Cpath%20transform%3D%22rotate%2890.0%2020%2020%29%22%20d%3D%22M20%2016.4Q12.8%207.4%2020%202Q27.2%207.4%2020%2016.4Z%22%20fill%3D%22%23f5d9a8%22/%3E%3Cpath%20transform%3D%22rotate%28135.0%2020%2020%29%22%20d%3D%22M20%2016.4Q12.8%207.4%2020%202Q27.2%207.4%2020%2016.4Z%22%20fill%3D%22%23f5d9a8%22/%3E%3Cpath%20transform%3D%22rotate%28180.0%2020%2020%29%22%20d%3D%22M20%2016.4Q12.8%207.4%2020%202Q27.2%207.4%2020%2016.4Z%22%20fill%3D%22%23f5d9a8%22/%3E%3Cpath%20transform%3D%22rotate%28225.0%2020%2020%29%22%20d%3D%22M20%2016.4Q12.8%207.4%2020%202Q27.2%207.4%2020%2016.4Z%22%20fill%3D%22%23f5d9a8%22/%3E%3Cpath%20transform%3D%22rotate%28270.0%2020%2020%29%22%20d%3D%22M20%2016.4Q12.8%207.4%2020%202Q27.2%207.4%2020%2016.4Z%22%20fill%3D%22%23f5d9a8%22/%3E%3Cpath%20transform%3D%22rotate%28315.0%2020%2020%29%22%20d%3D%22M20%2016.4Q12.8%207.4%2020%202Q27.2%207.4%2020%2016.4Z%22%20fill%3D%22%23f5d9a8%22/%3E%3Cpath%20transform%3D%22rotate%280.0%2020%2020%29%22%20d%3D%22M20%2018.4Q16.8%2014.4%2020%2012Q23.2%2014.4%2020%2018.4Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%2845.0%2020%2020%29%22%20d%3D%22M20%2018.4Q16.8%2014.4%2020%2012Q23.2%2014.4%2020%2018.4Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%2890.0%2020%2020%29%22%20d%3D%22M20%2018.4Q16.8%2014.4%2020%2012Q23.2%2014.4%2020%2018.4Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%28135.0%2020%2020%29%22%20d%3D%22M20%2018.4Q16.8%2014.4%2020%2012Q23.2%2014.4%2020%2018.4Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%28180.0%2020%2020%29%22%20d%3D%22M20%2018.4Q16.8%2014.4%2020%2012Q23.2%2014.4%2020%2018.4Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%28225.0%2020%2020%29%22%20d%3D%22M20%2018.4Q16.8%2014.4%2020%2012Q23.2%2014.4%2020%2018.4Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%28270.0%2020%2020%29%22%20d%3D%22M20%2018.4Q16.8%2014.4%2020%2012Q23.2%2014.4%2020%2018.4Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%28315.0%2020%2020%29%22%20d%3D%22M20%2018.4Q16.8%2014.4%2020%2012Q23.2%2014.4%2020%2018.4Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%280.0%2060%2060%29%22%20d%3D%22M60%2056.4Q52.8%2047.4%2060%2042Q67.2%2047.4%2060%2056.4Z%22%20fill%3D%22%23f5d9a8%22/%3E%3Cpath%20transform%3D%22rotate%2845.0%2060%2060%29%22%20d%3D%22M60%2056.4Q52.8%2047.4%2060%2042Q67.2%2047.4%2060%2056.4Z%22%20fill%3D%22%23f5d9a8%22/%3E%3Cpath%20transform%3D%22rotate%2890.0%2060%2060%29%22%20d%3D%22M60%2056.4Q52.8%2047.4%2060%2042Q67.2%2047.4%2060%2056.4Z%22%20fill%3D%22%23f5d9a8%22/%3E%3Cpath%20transform%3D%22rotate%28135.0%2060%2060%29%22%20d%3D%22M60%2056.4Q52.8%2047.4%2060%2042Q67.2%2047.4%2060%2056.4Z%22%20fill%3D%22%23f5d9a8%22/%3E%3Cpath%20transform%3D%22rotate%28180.0%2060%2060%29%22%20d%3D%22M60%2056.4Q52.8%2047.4%2060%2042Q67.2%2047.4%2060%2056.4Z%22%20fill%3D%22%23f5d9a8%22/%3E%3Cpath%20transform%3D%22rotate%28225.0%2060%2060%29%22%20d%3D%22M60%2056.4Q52.8%2047.4%2060%2042Q67.2%2047.4%2060%2056.4Z%22%20fill%3D%22%23f5d9a8%22/%3E%3Cpath%20transform%3D%22rotate%28270.0%2060%2060%29%22%20d%3D%22M60%2056.4Q52.8%2047.4%2060%2042Q67.2%2047.4%2060%2056.4Z%22%20fill%3D%22%23f5d9a8%22/%3E%3Cpath%20transform%3D%22rotate%28315.0%2060%2060%29%22%20d%3D%22M60%2056.4Q52.8%2047.4%2060%2042Q67.2%2047.4%2060%2056.4Z%22%20fill%3D%22%23f5d9a8%22/%3E%3Cpath%20transform%3D%22rotate%280.0%2060%2060%29%22%20d%3D%22M60%2058.4Q56.8%2054.4%2060%2052Q63.2%2054.4%2060%2058.4Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%2845.0%2060%2060%29%22%20d%3D%22M60%2058.4Q56.8%2054.4%2060%2052Q63.2%2054.4%2060%2058.4Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%2890.0%2060%2060%29%22%20d%3D%22M60%2058.4Q56.8%2054.4%2060%2052Q63.2%2054.4%2060%2058.4Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%28135.0%2060%2060%29%22%20d%3D%22M60%2058.4Q56.8%2054.4%2060%2052Q63.2%2054.4%2060%2058.4Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%28180.0%2060%2060%29%22%20d%3D%22M60%2058.4Q56.8%2054.4%2060%2052Q63.2%2054.4%2060%2058.4Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%28225.0%2060%2060%29%22%20d%3D%22M60%2058.4Q56.8%2054.4%2060%2052Q63.2%2054.4%2060%2058.4Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%28270.0%2060%2060%29%22%20d%3D%22M60%2058.4Q56.8%2054.4%2060%2052Q63.2%2054.4%2060%2058.4Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%28315.0%2060%2060%29%22%20d%3D%22M60%2058.4Q56.8%2054.4%2060%2052Q63.2%2054.4%2060%2058.4Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%280.0%2060%2020%29%22%20d%3D%22M60%2017.0Q54.0%209.5%2060%205Q66.0%209.5%2060%2017.0Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%2845.0%2060%2020%29%22%20d%3D%22M60%2017.0Q54.0%209.5%2060%205Q66.0%209.5%2060%2017.0Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%2890.0%2060%2020%29%22%20d%3D%22M60%2017.0Q54.0%209.5%2060%205Q66.0%209.5%2060%2017.0Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%28135.0%2060%2020%29%22%20d%3D%22M60%2017.0Q54.0%209.5%2060%205Q66.0%209.5%2060%2017.0Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%28180.0%2060%2020%29%22%20d%3D%22M60%2017.0Q54.0%209.5%2060%205Q66.0%209.5%2060%2017.0Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%28225.0%2060%2020%29%22%20d%3D%22M60%2017.0Q54.0%209.5%2060%205Q66.0%209.5%2060%2017.0Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%28270.0%2060%2020%29%22%20d%3D%22M60%2017.0Q54.0%209.5%2060%205Q66.0%209.5%2060%2017.0Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%28315.0%2060%2020%29%22%20d%3D%22M60%2017.0Q54.0%209.5%2060%205Q66.0%209.5%2060%2017.0Z%22%20fill%3D%22%231d3766%22/%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%2220%22%20r%3D%223%22%20fill%3D%22%23f5d9a8%22/%3E%3Cpath%20transform%3D%22rotate%280.0%2020%2060%29%22%20d%3D%22M20%2057.0Q14.0%2049.5%2020%2045Q26.0%2049.5%2020%2057.0Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%2845.0%2020%2060%29%22%20d%3D%22M20%2057.0Q14.0%2049.5%2020%2045Q26.0%2049.5%2020%2057.0Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%2890.0%2020%2060%29%22%20d%3D%22M20%2057.0Q14.0%2049.5%2020%2045Q26.0%2049.5%2020%2057.0Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%28135.0%2020%2060%29%22%20d%3D%22M20%2057.0Q14.0%2049.5%2020%2045Q26.0%2049.5%2020%2057.0Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%28180.0%2020%2060%29%22%20d%3D%22M20%2057.0Q14.0%2049.5%2020%2045Q26.0%2049.5%2020%2057.0Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%28225.0%2020%2060%29%22%20d%3D%22M20%2057.0Q14.0%2049.5%2020%2045Q26.0%2049.5%2020%2057.0Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%28270.0%2020%2060%29%22%20d%3D%22M20%2057.0Q14.0%2049.5%2020%2045Q26.0%2049.5%2020%2057.0Z%22%20fill%3D%22%231d3766%22/%3E%3Cpath%20transform%3D%22rotate%28315.0%2020%2060%29%22%20d%3D%22M20%2057.0Q14.0%2049.5%2020%2045Q26.0%2049.5%2020%2057.0Z%22%20fill%3D%22%231d3766%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2260%22%20r%3D%223%22%20fill%3D%22%23f5d9a8%22/%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23f5d9a8%22%20stroke-width%3D%221.5%22%3E%3Ccircle%20cx%3D%2240%22%20cy%3D%220%22%20r%3D%2220%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%2240%22%20r%3D%2220%22/%3E%3Ccircle%20cx%3D%2280%22%20cy%3D%2240%22%20r%3D%2220%22/%3E%3Ccircle%20cx%3D%2240%22%20cy%3D%2280%22%20r%3D%2220%22/%3E%3Ccircle%20cx%3D%2240%22%20cy%3D%2240%22%20r%3D%2220%22/%3E%3C/g%3E%3C/svg%3E")}
-body[data-pat=trellis]:before{display:block;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2272%22%20height%3D%2272%22%20viewBox%3D%220%200%2072%2072%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23e3a05f%22%20stroke-width%3D%223%22%3E%3Cpath%20transform%3D%22translate%2836%2036%29%22%20d%3D%22M0-30Q10-30%2010-20Q10-10%2020-10Q30-10%2030%200Q30%2010%2020%2010Q10%2010%2010%2020Q10%2030%200%2030Q-10%2030-10%2020Q-10%2010-20%2010Q-30%2010-30%200Q-30-10-20-10Q-10-10-10-20Q-10-30%200-30Z%22/%3E%3Cpath%20transform%3D%22translate%280%200%29%22%20d%3D%22M0-30Q10-30%2010-20Q10-10%2020-10Q30-10%2030%200Q30%2010%2020%2010Q10%2010%2010%2020Q10%2030%200%2030Q-10%2030-10%2020Q-10%2010-20%2010Q-30%2010-30%200Q-30-10-20-10Q-10-10-10-20Q-10-30%200-30Z%22/%3E%3Cpath%20transform%3D%22translate%2872%200%29%22%20d%3D%22M0-30Q10-30%2010-20Q10-10%2020-10Q30-10%2030%200Q30%2010%2020%2010Q10%2010%2010%2020Q10%2030%200%2030Q-10%2030-10%2020Q-10%2010-20%2010Q-30%2010-30%200Q-30-10-20-10Q-10-10-10-20Q-10-30%200-30Z%22/%3E%3Cpath%20transform%3D%22translate%280%2072%29%22%20d%3D%22M0-30Q10-30%2010-20Q10-10%2020-10Q30-10%2030%200Q30%2010%2020%2010Q10%2010%2010%2020Q10%2030%200%2030Q-10%2030-10%2020Q-10%2010-20%2010Q-30%2010-30%200Q-30-10-20-10Q-10-10-10-20Q-10-30%200-30Z%22/%3E%3Cpath%20transform%3D%22translate%2872%2072%29%22%20d%3D%22M0-30Q10-30%2010-20Q10-10%2020-10Q30-10%2030%200Q30%2010%2020%2010Q10%2010%2010%2020Q10%2030%200%2030Q-10%2030-10%2020Q-10%2010-20%2010Q-30%2010-30%200Q-30-10-20-10Q-10-10-10-20Q-10-30%200-30Z%22/%3E%3C/g%3E%3Cpath%20transform%3D%22rotate%280.0%2036%2036%29%22%20d%3D%22M36%2033.2Q31.52%2026.200000000000003%2036%2022Q40.480000000000004%2026.200000000000003%2036%2033.2Z%22%20fill%3D%22%236fa8a0%22/%3E%3Cpath%20transform%3D%22rotate%2890.0%2036%2036%29%22%20d%3D%22M36%2033.2Q31.52%2026.200000000000003%2036%2022Q40.480000000000004%2026.200000000000003%2036%2033.2Z%22%20fill%3D%22%236fa8a0%22/%3E%3Cpath%20transform%3D%22rotate%28180.0%2036%2036%29%22%20d%3D%22M36%2033.2Q31.52%2026.200000000000003%2036%2022Q40.480000000000004%2026.200000000000003%2036%2033.2Z%22%20fill%3D%22%236fa8a0%22/%3E%3Cpath%20transform%3D%22rotate%28270.0%2036%2036%29%22%20d%3D%22M36%2033.2Q31.52%2026.200000000000003%2036%2022Q40.480000000000004%2026.200000000000003%2036%2033.2Z%22%20fill%3D%22%236fa8a0%22/%3E%3Ccircle%20cx%3D%2236%22%20cy%3D%2236%22%20r%3D%223%22%20fill%3D%22%234f9c74%22/%3E%3Cpath%20transform%3D%22rotate%280.0%200%200%29%22%20d%3D%22M0%20-2.8000000000000003Q-4.48%20-9.799999999999999%200%20-14Q4.48%20-9.799999999999999%200%20-2.8000000000000003Z%22%20fill%3D%22%236fa8a0%22/%3E%3Cpath%20transform%3D%22rotate%2890.0%200%200%29%22%20d%3D%22M0%20-2.8000000000000003Q-4.48%20-9.799999999999999%200%20-14Q4.48%20-9.799999999999999%200%20-2.8000000000000003Z%22%20fill%3D%22%236fa8a0%22/%3E%3Cpath%20transform%3D%22rotate%28180.0%200%200%29%22%20d%3D%22M0%20-2.8000000000000003Q-4.48%20-9.799999999999999%200%20-14Q4.48%20-9.799999999999999%200%20-2.8000000000000003Z%22%20fill%3D%22%236fa8a0%22/%3E%3Cpath%20transform%3D%22rotate%28270.0%200%200%29%22%20d%3D%22M0%20-2.8000000000000003Q-4.48%20-9.799999999999999%200%20-14Q4.48%20-9.799999999999999%200%20-2.8000000000000003Z%22%20fill%3D%22%236fa8a0%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%220%22%20r%3D%223%22%20fill%3D%22%234f9c74%22/%3E%3Cpath%20transform%3D%22rotate%280.0%2072%200%29%22%20d%3D%22M72%20-2.8000000000000003Q67.52%20-9.799999999999999%2072%20-14Q76.48%20-9.799999999999999%2072%20-2.8000000000000003Z%22%20fill%3D%22%236fa8a0%22/%3E%3Cpath%20transform%3D%22rotate%2890.0%2072%200%29%22%20d%3D%22M72%20-2.8000000000000003Q67.52%20-9.799999999999999%2072%20-14Q76.48%20-9.799999999999999%2072%20-2.8000000000000003Z%22%20fill%3D%22%236fa8a0%22/%3E%3Cpath%20transform%3D%22rotate%28180.0%2072%200%29%22%20d%3D%22M72%20-2.8000000000000003Q67.52%20-9.799999999999999%2072%20-14Q76.48%20-9.799999999999999%2072%20-2.8000000000000003Z%22%20fill%3D%22%236fa8a0%22/%3E%3Cpath%20transform%3D%22rotate%28270.0%2072%200%29%22%20d%3D%22M72%20-2.8000000000000003Q67.52%20-9.799999999999999%2072%20-14Q76.48%20-9.799999999999999%2072%20-2.8000000000000003Z%22%20fill%3D%22%236fa8a0%22/%3E%3Ccircle%20cx%3D%2272%22%20cy%3D%220%22%20r%3D%223%22%20fill%3D%22%234f9c74%22/%3E%3Cpath%20transform%3D%22rotate%280.0%200%2072%29%22%20d%3D%22M0%2069.2Q-4.48%2062.2%200%2058Q4.48%2062.2%200%2069.2Z%22%20fill%3D%22%236fa8a0%22/%3E%3Cpath%20transform%3D%22rotate%2890.0%200%2072%29%22%20d%3D%22M0%2069.2Q-4.48%2062.2%200%2058Q4.48%2062.2%200%2069.2Z%22%20fill%3D%22%236fa8a0%22/%3E%3Cpath%20transform%3D%22rotate%28180.0%200%2072%29%22%20d%3D%22M0%2069.2Q-4.48%2062.2%200%2058Q4.48%2062.2%200%2069.2Z%22%20fill%3D%22%236fa8a0%22/%3E%3Cpath%20transform%3D%22rotate%28270.0%200%2072%29%22%20d%3D%22M0%2069.2Q-4.48%2062.2%200%2058Q4.48%2062.2%200%2069.2Z%22%20fill%3D%22%236fa8a0%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%2272%22%20r%3D%223%22%20fill%3D%22%234f9c74%22/%3E%3Cpath%20transform%3D%22rotate%280.0%2072%2072%29%22%20d%3D%22M72%2069.2Q67.52%2062.2%2072%2058Q76.48%2062.2%2072%2069.2Z%22%20fill%3D%22%236fa8a0%22/%3E%3Cpath%20transform%3D%22rotate%2890.0%2072%2072%29%22%20d%3D%22M72%2069.2Q67.52%2062.2%2072%2058Q76.48%2062.2%2072%2069.2Z%22%20fill%3D%22%236fa8a0%22/%3E%3Cpath%20transform%3D%22rotate%28180.0%2072%2072%29%22%20d%3D%22M72%2069.2Q67.52%2062.2%2072%2058Q76.48%2062.2%2072%2069.2Z%22%20fill%3D%22%236fa8a0%22/%3E%3Cpath%20transform%3D%22rotate%28270.0%2072%2072%29%22%20d%3D%22M72%2069.2Q67.52%2062.2%2072%2058Q76.48%2062.2%2072%2069.2Z%22%20fill%3D%22%236fa8a0%22/%3E%3Ccircle%20cx%3D%2272%22%20cy%3D%2272%22%20r%3D%223%22%20fill%3D%22%234f9c74%22/%3E%3C/svg%3E")}
-body[data-pat=lace]:before{display:block;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2288%22%20height%3D%2288%22%20viewBox%3D%220%200%2088%2088%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%239a9a9a%22%20stroke-width%3D%221.6%22%3E%3Cg%20transform%3D%22rotate%280%2044%2044%29%22%3E%3Cpath%20d%3D%22M44%206C40%2018%2030%2016%2028%2026C26%2036%2016%2034%206%2044%22/%3E%3Cpath%20d%3D%22M44%206C48%2018%2058%2016%2060%2026C62%2036%2072%2034%2082%2044%22/%3E%3Cpath%20d%3D%22M28%2026q-9%201-8-7q6-3%207%203M60%2026q9%201%208-7q-6-3-7%203M44%208q-7%206%200%2013q7-7%200-13%22/%3E%3C/g%3E%3Cg%20transform%3D%22rotate%28180%2044%2044%29%22%3E%3Cpath%20d%3D%22M44%206C40%2018%2030%2016%2028%2026C26%2036%2016%2034%206%2044%22/%3E%3Cpath%20d%3D%22M44%206C48%2018%2058%2016%2060%2026C62%2036%2072%2034%2082%2044%22/%3E%3Cpath%20d%3D%22M28%2026q-9%201-8-7q6-3%207%203M60%2026q9%201%208-7q-6-3-7%203M44%208q-7%206%200%2013q7-7%200-13%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
-body:not([data-pat=none]) main,body:not([data-pat=none]) .frame{margin-left:14px;margin-right:14px;border-radius:12px;background:color-mix(in srgb,var(--bg) var(--veil,93%),transparent)}
-body:not([data-pat=none]) main{padding-top:8px;padding-bottom:8px}
-.v p{white-space:nowrap}.v span.h{display:inline-block}.v p.spill{white-space:normal}.v p.spill .h{display:block;padding:0 12px}
-main{padding:0 8px}.letters button{font-size:22px;padding:14px 4px}.letters{grid-template-columns:repeat(3,1fr)}
-#bar button{min-width:52px}
-header,main,nav{max-width:36rem;margin:auto;padding:0 16px}
-button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--mark);border-radius:10px;padding:6px 14px;min-height:44px;cursor:pointer}
-button[aria-pressed=true]{background:var(--mark);color:var(--bg)}
-.frame{border:3px double var(--mark);border-radius:4px;margin:16px 0;padding:14px;position:relative}
-.frame:before,.frame:after{content:"۞";position:absolute;top:-16px;right:10px;background:var(--bg);color:var(--mark);padding:0 6px;font-size:22px}.frame:after{right:auto;left:10px}
-h1{font-size:30px;margin:4px 0;line-height:1.8;font-weight:400}h2{margin:0;font-size:30px;font-weight:400;color:var(--mark)}small{font-size:15px;opacity:.75}
-.letters{display:grid;grid-template-columns:1fr 1fr;gap:12px}.letters button{font-size:26px;padding:18px}
-.v{font-size:var(--size);line-height:var(--lh);padding:10px 0}.v p{margin:0}
-.n{color:var(--mark);font-size:18px;line-height:1}
+/* Themes: existing 9 + 4 new (parchment, obsidian, saffron, slate) */
+:root,[data-bg=manuscript]{--bg:#f6f0e1;--ink:#1d1812;--mark:#9c2f22;--card:#fffaf0;--muted:rgba(29,24,18,.65)}
+[data-bg=teal]{--bg:#0b4f5c;--ink:#f6efd9;--mark:#e3bd62;--card:#10606e;--muted:rgba(246,239,217,.72)}
+[data-bg=night]{--bg:#000000;--ink:#f3ecdd;--mark:#e0765f;--card:#171412;--muted:rgba(243,236,221,.68)}
+[data-bg=indigo]{--bg:#171d45;--ink:#f4ecd8;--mark:#e6bc55;--card:#232b5e;--muted:rgba(244,236,216,.72)}
+[data-bg=green]{--bg:#0e3b2e;--ink:#f5efdc;--mark:#dfb95a;--card:#164b3b;--muted:rgba(245,239,220,.72)}
+[data-bg=royal]{--bg:#14294f;--ink:#f6efda;--mark:#e3bd62;--card:#1d3763;--muted:rgba(246,239,218,.72)}
+[data-bg=dusk]{--bg:#33496b;--ink:#fbf2dd;--mark:#f5d9a8;--card:#3f5878;--muted:rgba(251,242,221,.75)}
+[data-bg=ivory]{--bg:#fbf3e3;--ink:#24180f;--mark:#a8481f;--card:#fffaf0;--muted:rgba(36,24,15,.65)}
+[data-bg=snow]{--bg:#ffffff;--ink:#141414;--mark:#7a1f2b;--card:#f4f4f4;--muted:rgba(20,20,20,.6)}
+[data-bg=parchment]{--bg:#efe3c6;--ink:#2b1f14;--mark:#8a3a1b;--card:#f8efda;--muted:rgba(43,31,20,.68)}
+[data-bg=obsidian]{--bg:#101218;--ink:#e9e4d8;--mark:#d4a84f;--card:#1a1e28;--muted:rgba(233,228,216,.65)}
+[data-bg=saffron]{--bg:#f8ebd2;--ink:#2c1d0e;--mark:#b85a0b;--card:#fff6e5;--muted:rgba(44,29,14,.65)}
+[data-bg=slate]{--bg:#1f2a33;--ink:#f0ede4;--mark:#7ec4cf;--card:#2a3844;--muted:rgba(240,237,228,.7)}
+
+:root{--font:"Maghrebi Mabsut","Alkalami",serif;--size:28px;--lh:2.2}
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--font);
+  text-align:center;
+  min-height:100vh;
+  padding:calc(52px + env(safe-area-inset-top)) 0 calc(40px + env(safe-area-inset-bottom));
+  -webkit-tap-highlight-color:transparent;
+}
+
+/* Top bar progress & corner menu */
+#prog-track{
+  position:fixed;
+  top:0;left:0;right:0;
+  height:3px;
+  background:color-mix(in srgb,var(--mark) 18%,transparent);
+  z-index:120;
+  pointer-events:none;
+}
+#prog-fill{
+  height:100%;
+  width:0%;
+  background:var(--mark);
+  transition:width .12s linear;
+}
+#prog-pct{
+  position:fixed;
+  top:calc(10px + env(safe-area-inset-top));
+  right:14px;
+  z-index:110;
+  font-family:system-ui,-apple-system,sans-serif;
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:.03em;
+  color:var(--ink);
+  background:color-mix(in srgb,var(--card) 88%,transparent);
+  border:1px solid color-mix(in srgb,var(--mark) 45%,transparent);
+  border-radius:999px;
+  padding:5px 10px;
+  line-height:1;
+  direction:ltr;
+  pointer-events:none;
+  backdrop-filter:blur(6px);
+}
+
+/* Top-left floating menu button */
+#menu-btn{
+  position:fixed;
+  top:calc(8px + env(safe-area-inset-top));
+  left:12px;
+  z-index:115;
+  width:40px;height:40px;
+  border-radius:12px;
+  border:1px solid color-mix(in srgb,var(--mark) 55%,transparent);
+  background:color-mix(in srgb,var(--card) 90%,transparent);
+  color:var(--ink);
+  display:flex;align-items:center;justify-content:center;
+  cursor:pointer;
+  padding:0;
+  backdrop-filter:blur(6px);
+}
+#menu-btn svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* Dropdown menu (anchored top-left) */
+#menu{
+  position:fixed;
+  top:calc(54px + env(safe-area-inset-top));
+  left:12px;
+  z-index:114;
+  width:min(310px,calc(100vw - 24px));
+  max-height:calc(100vh - 76px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+  overflow-y:auto;
+  background:var(--card);
+  color:var(--ink);
+  border:1px solid color-mix(in srgb,var(--mark) 60%,transparent);
+  border-radius:16px;
+  padding:12px;
+  box-shadow:0 12px 32px rgba(0,0,0,.28);
+  direction:ltr;
+  text-align:left;
+  font-family:system-ui,-apple-system,sans-serif;
+}
+#menu[hidden]{display:none!important}
+.m-row{margin:0 0 12px}
+.m-row:last-child{margin-bottom:0}
+.m-lbl{
+  display:flex;align-items:center;gap:6px;
+  font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:6px;
+}
+.m-lbl svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.m-grid{display:flex;flex-wrap:wrap;gap:6px}
+.m-btn{
+  font:inherit;font-size:12px;font-weight:500;
+  color:var(--ink);
+  background:var(--bg);
+  border:1px solid color-mix(in srgb,var(--mark) 35%,transparent);
+  border-radius:10px;
+  padding:7px 10px;
+  min-height:36px;
+  display:inline-flex;align-items:center;justify-content:center;gap:5px;
+  cursor:pointer;
+}
+.m-btn[aria-pressed=true]{
+  background:var(--mark);
+  color:var(--bg);
+  border-color:var(--mark);
+}
+.m-btn svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.m-swatches{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.swatch{
+  width:100%;aspect-ratio:1;
+  border-radius:50%;
+  border:2px solid color-mix(in srgb,var(--ink) 22%,transparent);
+  padding:0;cursor:pointer;
+  position:relative;
+}
+.swatch[aria-pressed=true]{
+  border-color:var(--mark);
+  box-shadow:0 0 0 2px var(--card) inset;
+  transform:scale(1.08);
+}
+.m-range{display:flex;align-items:center;gap:8px}
+.m-range input[type=range]{flex:1;accent-color:var(--mark);cursor:pointer}
+.m-val{font-size:12px;font-weight:600;min-width:34px;text-align:right;color:var(--ink)}
+
+/* Main reading layout */
+header,main{max-width:36rem;margin:auto;padding:0 14px}
+.frame{
+  border:3px double var(--mark);
+  border-radius:6px;
+  margin:8px 0 16px;
+  padding:14px;
+  position:relative;
+}
+.frame:before,.frame:after{
+  content:"۞";
+  position:absolute;top:-16px;right:10px;
+  background:var(--bg);color:var(--mark);
+  padding:0 6px;font-size:20px;
+}
+.frame:after{right:auto;left:10px}
+h1{font-size:28px;margin:4px 0;line-height:1.75;font-weight:400}
+h2{margin:0;font-size:28px;font-weight:400;color:var(--mark);line-height:1.5}
+small{font-size:14px;opacity:.78;display:block;margin-top:4px;line-height:1.6}
+
+.letters{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.l-btn{
+  font:inherit;font-size:22px;
+  color:inherit;background:var(--card);
+  border:1px solid var(--mark);
+  border-radius:10px;
+  padding:14px 4px;
+  min-height:54px;
+  cursor:pointer;
+}
+.resume-btn{
+  font:inherit;font-size:18px;
+  color:var(--bg);background:var(--mark);
+  border:1px solid var(--mark);
+  border-radius:12px;
+  padding:10px 16px;
+  margin:6px 0 14px;
+  cursor:pointer;
+}
+
+.v{font-size:var(--size);line-height:var(--lh);padding:10px 0}
+.v p{margin:0;white-space:nowrap}
+.v span.h{display:inline-block}
+.v p.spill{white-space:normal}
+.v p.spill .h{display:block;padding:0 10px}
+.n{color:var(--mark);font-size:17px;line-height:1;display:inline-block;margin-top:2px}
 .chant .v{font-size:calc(var(--size)*1.2)}
 .chant .ref p:first-child{color:var(--mark)}
-#bar{position:fixed;bottom:0;left:0;right:0;background:var(--card);border-top:1px solid var(--mark);padding:8px 8px calc(8px + env(safe-area-inset-bottom));display:flex;gap:6px;justify-content:center;flex-wrap:wrap;transition:opacity .4s}
-body.playing #bar{opacity:.3}
-#panel{position:fixed;left:8px;right:8px;bottom:calc(72px + env(safe-area-inset-bottom));max-width:34rem;margin:auto;background:var(--card);border:1px solid var(--mark);border-radius:14px;padding:12px;max-height:70vh;overflow:auto}
-#panel div{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:8px 0}
-input[type=range]{width:100%;direction:ltr;accent-color:var(--mark)}
-[hidden]{display:none!important}
-</style></head><body>
-<header id="head"></header><main id="main"></main>
-<div id="panel" hidden></div><nav id="bar"></nav>
+
+body.playing #menu-btn,body.playing #prog-pct{opacity:.35;transition:opacity .35s}
+</style>
+</head>
+<body>
+<div id="prog-track"><div id="prog-fill"></div></div>
+<button id="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+  <svg viewBox="0 0 24 24"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+</button>
+<div id="prog-pct" aria-live="polite">0%</div>
+<div id="menu" hidden role="menu"></div>
+
+<header id="head"></header>
+<main id="main"></main>
+
 <script>
 const D=[{"t":"حرف الألف","v":[["أَمَوْلَايَ يَا خَيْرَ الْبَرِيَّةِ خَيْرَ مَنْ","بِهِ يُهْتَدَى أَوْ يُقْتَدَى بَهْجَةَ الزَّمَنُ"],["أَتَيْتَ لَنَا يَا رَحْمَةَ اللَّهِ شَافِعًا","لِكُلِّ الْبَرَايَا مُفْرَدًا مَلْجَأَ طَبَنْ"],["بِكَ اخَتُتِمَ الْإِرْسَالُ بَلْ جِئْتَ نَاسِخًا","لِمَا شَرَعُوا يَا كَامِلَ السِّرِّ وَالْعَلَنْ"],["كِتَابُكَ خَيْرٌ وَهُوَ دِينُكَ مِثْلُهُ","وَأُمَّتُكَ الْفُضْلَى بِكُمْ فِي ذُرَى الْقُنَنْ"],["فَمَا نَبْتَغِي خَيْرُ الْعِبَادِ مُحَمَّدٌ","وَلَمْ يُلْفَ مَعْبُودٌ سِوَى خَالِقِ الْمِنَنْ"],["قَدْ أَبْصَرَهُ بِالنُّورِ وَالْعِلْمِ وَالْهُدَى","ذَوُو الْفَوْزِ إِذْ يُعْمِي الضَّلَالُ ذَوِي الْوَسَنُ"],["تَنَوَّرْتُهُ عَبْدًا لَدَى الْحَقِّ سَيِّدًا","لِسَادَاتِ هَذَا الْخَلْقِ آدَمُ ثُمَّ مَنْ"],["بهِ آدَمٌ نَالَ الْخِلافَةَ كَعْبَةً","لَهُ سَجَدَ الْأَمْلَاكُ فِي الْخُلْدِ إِذْ سَكَنْ"],["بِهِ طُفِئَتْ نَارُ الْخَلِيلِ وَقَدْ غَدَتْ","رِيَاضَ جِنَانٍ مِنْحَةً تُفْقِدُ الْمِنَـنْ"],["بِهِ فَلَقَ الْبَحْرَ الْكَلِيمُ وَأُغْرِقَتْ","جُنُودُ الْعِدَى فِي غَايَةِ الْحُزْنِ وَالْوَهَنْ"],["بِهِ يُوسُفُ نَالَ الْعَلَاءَ وَقَدْ شُفِي","بِهِ عَيْنُ يَعْقُوبَ الصَّفِيِّ مَتَى حَزَنْ"],["بِهِ اهْتَزَّ بَيْتُ اللَّهِ إِذْ طَافَ آمِنًا","بِهِ وَتَلَا الذِّكْرَ الْحَكِيمَ وَقَدْ أَذَنْ"],["بِهِ ازْدَانَ أَقْطَارُ الْبَسِيطَةِ لَمْ تَجِدْ","سِوَى نُورِهِ ظَرْفَ الْمَكَانَاتِ وَالزَّمَنْ"],["بِهِ وَإِلَيْهِ الدَّهْرَ سَيْرِي فَإِنَّنِي","أَسِيرٌ أَسِيرُ الْيَوْمَ فِي الْقَيْدِ وَالْوَهَنْ"],["عَلَى أَنَّ مِنْ حُبِّ الْأَمِينِ وَذِكْرِهِ","أُرَبِّي غِيَانًا بِالْتِفَاتٍ لَنَا يُعَـنْ"],["مَتَى جِئْتَنَا ضَاءَ الْبَرِيَّةُ بَعْدَمَا","تراكم لَيْلُ الْجَهْلِ وَالْجَهْلُ قَدْ ظَعَنْ"],["وَقَدْ قُدْتَ خَلْقًا لِلسَّعَادَةِ بَعْدَمَا","قَدِ اسْتَوْجَبُوا شَرَّ الْمَآبِ مَدَى الزَّمَنْ"],["أجِرْنِي مِنَ النِّيرَانِ مَا فِي طَاقَةٌ","بِرُؤْيَةِ نِيرَانٍ فَجِسْمِيَ قَدْ وَهَنْ"],["كَذَا لِي أَحْبَابٌ أَجِرْهُمْ وَهَبْتُهُمْ","لَكَ الدَّهْرَ خَيْرَ النَّاسِ فَلْيَسْعَدُوا كَمَنْ"],["حَبَوْا لِيَ إِحْسَانًا كَثِيرًا وَإِنَّنِي","فَقِيرٌ وَقِيرٌ كَيْفَ أَجْزِيهِمُ الْحَسَنُ"],["فَلِي وَلَهُمْ يَكْفِي التَّعَلُّقُ دَائِمًا","بِذَيْلِ شَفِيعِ الْخَلْقِ مَنْ أَحْسَنَ السَّنَنْ"],["وَأَرْجُو بِهِ سِتْرًا وَعَفْوًا وَتَوْبَةً","وَهَدْيًا وَتَوْفِيقًا لِظَهْرِي وَمَا بَطَنْ"],["وَتَحْلُو حَيَاتِي مَا حَبِيتُ وَبَعْدَهَا","سَيَحْلُو مَمَاتِي لَا أَرَى بَعْدَهُ فِتَنْ"],["بَلْ أَلْقَى رَسُولَ اللَّهِ أُلْفِي مَدَائِحِي","لَدَيْهِ وَيُعْلِينِي إِلَى الْمُنْصِبِ الْحَسَنُ"],["عَلَيْهِ صَلاةُ اللهِ ثُمَّ سَلَامُهُ","وَيَحْفَظُ لِي دِينِي وَقَوْمِي كَذَا الْوَطَنْ"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","وَيَقْبَلُنِي طَهَ الْأَمِينُ وَيَشْفَعَنْ"],["فَلَابْنِ زُهَيْرٍ قَدْ أَجَرْتَ بِبُرْدَةٍ","أجزْنِي بِبُرْدِ وَاقْبَلِ الْمَدْحَ وَاقْبَلَنْ"],["تَذَكَّرْتُ لَا أَنِّي نَسِيتُ مُحَمَّدًا","يُرَتِّلُ ذِكْرَ اللَّهِ فِي السِّرِّ كَالْعَلَنْ"],["تَذَكَّرْتُ وَهَابَ الْأُلُوفِ مُحَمَّدًا","وَمُخْزِي ذَوِي الْكُفْرَانِ بِالْبَأْسِ وَالْمِحَنْ"],["تَذَكَّرْتُ أَبْهَى النَّاسِ طَهَ مُحَمَّدًا","جميلاً جليلاً لا يُعَابُ وَلَا يُزَنْ"],["كَأَنِّي بِهِ فِي حَالَةِ الْبَسْطِ بَاسِطًا","أَيَادٍ لَهَا حَارَ الْجَمِيعُ وَقَدْ قَرَنْ"],["كأني بِهِ وَهُوَ الرَّسُولُ لِخَالِقِي","يُبِينُ الْهُدَى سُبْلَ الْمَعَالِي لِمَنْ فَطَنْ"],["كَأَنِّي بِنَفْسِي وَالطَّبَاءُ تَكَاثَرَتْ","عَلَيَّ أُرَبِّي الْفَضْلَ لَا أَخْتَشِي غَبَنْ"],["أُرَبِّي غِنَى الدَّارَيْنِ وَالْعِلْمَ وَالْهُدَى","مُبَارَكَ نَسْلٍ طُولَ دَهْرٍ عَلَى سُنَنْ"],["عَلَيْكَ صَلاةُ اللهِ ثُمَّ سَلَامُهُ","فَلَمْ أَتَّخِذْ تُرْسًا سِوَاكَ وَلَا مِجَنْ"],["عَلَيْكَ صَلاةُ اللهِ ثُمَّ سَلَامُهُ","فَلَوْلاكَ لا أَبْكِي عَلَى الدُّورِ وَالدِّمَنْ"],["عَلَيْكَ صَلاةُ اللهِ ثُمَّ سَلَامُهُ","وَالٍ وَصَحْبِ أَحْرَزُوا الْفَوْزَ وَالْمِنَنْ"]]},{"t":"حرف الباء","v":[["بِصَوْمِي وَحَجِي لَمْ أَثِقُ فَالْوَثَائِقُ","بِفَضْلِ كَرِيمٍ يَوْمَ تُبْلَى الْحَقَائِقُ"],["أُصَلِّي امْتِتَالاً أَذْكُرُ اللهَ تَالِيَّا","وَمَا ثُمَّ شَيْءٌ إِنْ تَبَصَّرَ ذَائِقُ"],["تَغَمَّدْ بِفَضْلٍ عَبْدَ سُوءٍ مُقَصِرًا","فَتُنْقِذُهُ ضَاقَتْ عَلَيْهِ الطَّرَائِقُ"],["فَكَمْ ضَاقَ سُبْلُ الْعَبْدِ بِالْكَرْبِ وَالْأَسَى","وَوَافَى وَإِذْ وَافَاكَ زَالَ الْمُضَابِـقُ"],["فَقَدْ جِئْتَ بِالدِّينِ الْحَنِيفِ مُهَدِّدًا","وَدَافَعْتَ عَنْهُ وَالسُّيُوفُ بَوَارِقُ"],["فَآلَ الْعِدَى مِنْ بِأُسِهِمْ قَدْ تَقَهْقَرُوا","وَبَيَّنْتَ نَهْجًا فَازَ مِنْهُ الْخَلَائِقِ"],["وَإِنِّي مُحِبٌ شَاعِرٌ خَادِمٌ لَكُمْ","وَشَرْحُ وِدَادِي ضَاقَ مِنْهُ الْمَهَارِقُ"],["تَسَمَّى رِجَالٌ بِالْخَدِيمِ وَإِنَّنِي","أُسَاجِلُهُمْ لَا أَنْتَنِي وَأُسَابِقُ"],["أُسَابِقُهُمْ مَا عِشْتُ فِيكَ وَإِنْ أَمُتْ","يُسَاجِلُهُمْ فَرْعِي وَفِيكَ يُسَابِقُ"],["لِحُبِّكَ يَدْعُونِي دَوَاعٍ عَدِيدَةٌ","جَمَالٌ وَإِحْسَانٌ وَطَبْعٌ مُوَافِقُ"],["شَجَاعَةُ نَفْسٍ ثُمَّ عَزْمٌ وَعِفَّةٌ","وَحِلْمٌ وَجُودٌ حَارَ فِيهِ الطَّوَارِقُ"],["وَعَقْلٌ وَزُهْدٌ ثُمَّ حَزْمٌ وَحِكْمَةٌ","وَصَبْرٌ مَتَى سَاقَ الْبَلِيَّاتِ خَالِقُ"],["وَآيَاتُ صِدْقٍ بَانَ جَمْرًا بِأَنَّهَا","مِنَ اللَّهِ كُلُّ الْأَمْرِ رَاقٍ وَرَائِقُ"],["إِذْ أَنْتَ الَّذِي قَدْ جِئْتَ بِالصِّدْقِ صَادِقًا","فَإِنَّكَ مَصْدُوقٌ وَإِنَّكَ صَادِقُ"],["عَلَيْكَ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","فَبَرْهَامُ حِبُّ عَاشِقٌ فِيكَ وَامِقُ"],["أَتَعْرِفُ مَنْ أَهْوَاهُ حَقًّا مُحَمَّدًا","نَبِيٌّ لِكُلِّ الْأَنْبِيَا وَهُوَ سَابِقُ"],["أَتَعْرِفُهُ ذَاكَ الشَّفِيعُ وَإِنَّهُ","لوا الْحَمْدِ فِي كَفَّيْهِ وَالْكُلُّ رَامِقُ"],["أَتَعْرِفُ طَهَ مَنْ يَلُوذُ بِحِقْوِهِ","أَبُو الْبَشَرِ الْعَالِي وَبَرْهَامُ لَأَحِقُ"],["وَنُوحٌ وَمُوسَى ثُمَّ عِيسَى وَكُلُّهُمْ","يَرَى أَنَّ هَذَا بِالشَّفَاعَةِ لَائِقُ"],["فَيَشْفَعُ مَحْمُودُ الْمَقَامِ مُشَفَّعًا","وَمُعْطًا سُؤَالاً وَهُوَ بِالْحَقِّ وَاثِقُ"],["أَرَانِي مَعَ الْعِلَاتِ أَرْمُقُ نَحْوَهُ","أُرَبِّي الْتِفَاتًا مِنْهُ تَبْدُ الْخَوَارِقُ"],["إِذَا الْتَفَتَ الْهَدِي إِلَيَّ فَإِنَّهُ","يُغَلِّي ظَلامِي نُورُهُ وَالْحَقَائِقُ"],["وَيُلْحِقْنِي بِالسَّابِقِينَ تَكَرُّمًا","يُبَاسِطُنِي فِي جَمْعِهِ وَيُعَانِقُ"],["وَيَسْمَعُ مِنِّي ذِكْرَهُ وَمَدِيحَهُ","يُفَاخِرُ بِي فِي الْأَنْبِيَا وَيُرَافِقُ"],["أَقُولُ لَهُ صَحْبِي وَأَهْلَ مَوَدَّتِي","فَقَالَ ادْخُلُوا صَحْبَ الْخَدِيمِ تَسَابَقُوا"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","وَآلٍ وَصَحْبِ سَاجَلُوا وَتَسَابَقُوا"]]},{"t":"حرف الجيم","v":[["جَزَى اللهُ رَبُّ النَّاسِ خَيْرًا مُحَمَّدًا","وَيَا لَيْتَ شِعْرِي مَا أَرُومُ لِأَحْمَدَا"],["فَأَفْضَلُ خَلْقِ اللَّهِ طُرًّا مُحَمَّدٌ","وَأَكْرَمُهُمْ نَفْسًا وَصِهْرًا وَمَحْتِدَا"],["وَأَحْسَنُهُمْ خَلْقًا وَخُلْقًا وَمَنْطِقًا","وَأَكْرَمُهُمْ قَوْمًا وَأَنْدَى وَأَجْوَدَا"],["وَأَطْهَرُ خَلْقِ اللَّهِ جِسْمًا وَمَلْبَسًا","وَأَطْيَبُهُمْ حَيًّا وَمِيْتًا وَأَفْيَدَا"],["وَأَرْحَمُ فِي الدُّنْيَا وَالْأُخْرَى وَإِنَّهُ","شَفِيعُ الْوَرَى وَالْكُلُّ لِلْخَوْفِ أَرْعِدَا"],["فَكُلُّ نَبِيءٍ قَالَ نَفْسِي وَأُمَّتِي","يَقُولُ وَيَدْنُو حَامِدًا وَمُحَمَّدًا"],["وَأَيْنَ خَلِيلُ اللَّهِ أَيْنَ كَلِيمُهُ","حَبِيبِي حَبِيبُ اللَّهِ مُعْطِي الْوَرَى الْجَدَا"],["وَأَيْنَ صَفِيُّ اللَّهِ وَالرُّوحُ رُوحُهُ","أُفَضْلُ طَهَ الْهَاشِمِي تَعَمَّدَا"],["وَأَدْعُوكَ خَيْرَ الرُّسُلِ سَيِّدَ خَلْقِهِ","عَلَيْكَ صَلاةُ اللَّهِ أَفْضَلَ مَنْ هَدَى"],["عَلَيْكَ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","صَلَاةً وَتَسْلِيمًا يَقُودَانِ لِلْهُدَى"],["عَلَيْكَ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","أُحِبُّكَ شَخْصًا قَبْلَ أَنْ تُجْزِلَ النَّدَى"],["بكَوْلَخَ وَهُنَا قَدْ أَرِقْتُ لِذِكْرِهِ","وَقَدْ نَامَ جَارَاتِي وَحُبِّي تَوَقَّدَا"],["أُسَامِرُهُ لَيلِي وَقَدْ حَالَ دُونَهُ","مَهَامِهُ أَطْوِي فَدْفَدًا ثُمَّ فَدْفَدَا"],["أطِيرُ بِهِ مِنْهُ لَهُ مُتَرَبِّما","سَرَيْنَا وَنَجْمٌ قَدْ أَضَاءَ فَمُذْ بَدَا"],["بِرَوْحِيَ لَا رُوحِي وَجِسْمِي وَلَيْتَنِي","بِجِسْمِيَ فِي دُورِي أَتَيْتُ مُحَمَّدًا"],["أَوَاجِهُ طَهَ الْهَاشِمِي بِبَيْتِهِ","أُبَلِّغُهُ تَسْلِيمَ قَوْمِي الْأُلَى هَدَى"],["أَنَالُ مَرَامِي فَوْقَ مَا كُنْتُ آمِلاً","إِذَا طِرْتُ لِلْهَادِي الَّذِي الْكُلَّ أَرْشَدَا"],["عَلَيْكَ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","لِتَقْبَلَ بُنْيَانِي وَتُبْقِيهِ مَسْجِدًا"],["عَلَيْكَ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","لِتَرْفَعَ مَنْ يُعْلِي بِنَاهُ وَتُسْعِدًا"],["وَيَاوِي لَهُ كُلُّ الْمَسَاجِدِ وَاحْمِهِ","مِنَ الْمُحْدَثَاتِ السُّودِ لِلذِكْرِ سَرْمَدَا"],["وَتَجْمَعَ فِيهِ الْخَيْرَ وَالْعِلْمَ وَالتَّقَى","إِلَى أَبَدِ الْآبَادِ لَمْ يَلْقَ مُلْحِدًا"],["يَسِيرُ بِنَا نَحْوَ التَّقَدُّمِ دَائِمًا","بدِينٍ وَدُنْيَا بَاهِرَ السِّرِ مُفْرَدًا"],["عَلَيْكَ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","مَدِينَةُ تَبْقَى مَعْقِلَ الْأَمْنِ وَالْهُدَى"],["عَلَيْكَ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","وَالٍ وَصَحْبِ كُلُّهُمْ لِيَ مُقْتَدَى"]]},{"t":"حرف الدال","v":[["دليلي نبي قَائِدِي وَهُوَ مُرْشِدِي","وَأَسْعَى لِرَفْعِ الدِّينِ غَيْرَ مُهَدَّدِ"],["دَفَعْتُ عَنِ الدِّينِ الْحَنِيفِ بِكَلْكَلِي","وَيَا وَيْحَ قَرْنٍ فِي نِطَاحٍ لِجَلْمَدِ"],["دَسَائِسُ أَهْلِ الْمَكْرِ رُدَّتْ لِنَحْرِهِمْ","وَوَيْلٌ لِمَنْ نَاوَى الرَّقِيبَ بِمَرْصَدِ"],["دَعُونِي لِمَدْحِ الْهَاشِمِي وَذِكْرِهِ","غَنِيتُ بِهِ عَنْ غَيْرِهِ وَهُوَ مَسْنَدِي"],["دَرَوْنِي خَدِيمَ الْمُنْحَمِنَّا الَّذِي عَلَتْ","بِهِ الْمِلَّةُ الْغَرَّا بِغَيْبِ وَمَشْهَدِ"],["دَعَاهُمْ إِلَى هَدْيِ الْكِتَابِ فَمَنْ بَغَى","فَذَا السَّيْفُ قَدْ يَهْدِي بِهِ كُلَّ مُعْتَدِ"],["دلالاتُ صِدْقٍ قَدْ تَبَدَّتْ بِقَوْلِهِ","وَبِالْفِعْلِ وَالْخُلْقِ الْعَظِيمِ فَقَدْ قَدِ"],["شَرِيعَتُهُ آيَاتُهُ وَصِحَابُهُ","وَعُنْصُرُهُ مِنْ بَعْدِ أَفْضَلِ مَوْلِدِ"],["نَشَا فَائِقًا فِي الْبَرِّ وَالْعَدْلِ وَالْوَفَا","وَمَا فِيهِ مَذْمُومٌ وَمَا فِيهِ مِنْ دَدِ"],["فَمَا ظَلَمَ الْهَادِي وَلَا مَانَ نَاطِقَا","وَمَا جَاءَ بِالْفَحْشَا مَدَى الدَّهْرِ صِنْدِدِي"],["فَأَفْضَلُ خَلْقِ اللَّهِ حَقًّا مُحَمَّدٌ","وَأَحْمَدُ كُلِّ الرُّسْلِ فِي الْيَوْمِ وَالْغَدِ"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","فَلِي الْفَخْرُ فِي ذِكْرِ الْحَبِيبِ مُحَمَّدِ"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","مَدِيحِيَ خَمْرٌ يَزْدَرِي كُلَّ صَرْخَدِ"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","أجرني أَجِرْنِي مُصْطَفَايَ وُ مُنْجِدِي"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","أجِرْنِي يَا طَهَ بِنَيْلِي لِمَقْصَدِي"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","وَالٍ وَصَحْبِ كُلُّهُمْ خَيْرُ مُرْشِدِ"]]},{"t":"حرف الهاء","v":[["هُدَى الْمُنْحَمِنَّا مُعْجِبِي لَسْتُ أَعْجَبُ","لِشَيْءٍ مِنَ الْأَشْيَا سِوَاهُ وَأَرْغَبُ"],["رَسُولٌ سُمَاهُ صَادِقٌ لَيْسَ نَاطِقَا","بِشَيْءٍ سِوَى وَحْيِ الْإِلَهِ وَيُعْرِبُ"],["فَحَقُّ يَقِينُ مَا سِوَاهُ مُشَكَّكٌ","وَمُحْتَمِلُ تَحْقِيقَهُ الدَّهْرَ يَتْعَبُ"],["فَمَنْ لِسِوَى الْهَدِي يَرُومُ قِيَادَتِي","فَذَكَ الْمُعَنَّى وَهُوَ أَشْقَى وَأَخْيَبُ"],["فَلَمْ أَرْضَ تَغْبِيراً وَلَسْتُ مُبَدِّلاً","فَمَذْهَبَ غَيْرِ الْهَاشِمِي لَسْتُ أَذْهَبُ"],["وَنَبِّجُ سَبِيلِي وَاضِحٌ لِمَنِ اهْتَدَى","وَقَدْ خَابَ مَنْ يَبْغِي اعْوِجَاجِي وَيَطْلُبُ"],["عَلَى السَّلَفِ الْأَعْلَامِ رِضْوَانُ رَبِّهِمْ","فَقَدْ دَرَسُوا نَهْجَ الْأَمِينِ وَهَذَّبُوا"],["وَلَيْسَ لَهُمْ شَيْءٌ سِوَى قَفْرٍ أَحْمَدٍ","وَلَيْسَ لَنَا بَلْهَ ابْتِدَاعًا يُعَقَّبُ"],["عَلَى ذَا دَرَجْنَا لَا مَلَامَ فَكُلُّنَا","عَلَيْهِ اخْتِيَارٌ كَيْفَ يَنْحُو وَيَذْهَبُ"],["أَلَا فَشْهَدُوا أَنِّي أُحِبُّ مُحَمَّدًا","وَأَبْغَضُ كُفْرَانًا كَنَارٍ تَلَهَّبُ"],["أَحَبُّ إِلَيَّ مِنْ وَلِيدِي وَوَالِدِي","وَنَفْسِي وَأَهْلِي بَلْهَ مَا لِي سَيُحْسَبُ"],["أُحِبُّ لِذَاتِ اللَّهِ حَقًّا وَإِنَّنِي","حَلَا لِي إِيمَانِي وَنَهَجِي مُهَذَّبُ"],["فَإِنْ فَاخَرَ الْأَقْوَامُ حَقًّا فَإِنَّنِي","أُفَاخِرُ بِالْهَادِي الْأَمِينِ وَأَطْرَبُ"],["وَرَبِّي وَرَبِّي اللَّهُ حَقًّا فَلَمْ أَخَفْ","لِتَهْدِيدِ جَبَّارٍ حَجَا يَتَقَلَّبُ"],["فَلَمْ أَرْجُ مَخْلُوفًا وَلَسْتُ بِطَامِع","في شَخْصٍ سِوَى شَخْصٍ لِرَبِّي يُقَرِّبُ"],["وُقُوْفِي لَدَى بَابِ الْمُهَيْمِنِ دَائِمًا","وَفَقْرِي إِلَيْهِ لَا لِمَلْكِ يُحَجَّبُ"],["غَنِيتُ بِهِ يَكْفِي لِفَقْرِي وَفَاقَتِي","يُلِينُ الْقَوَاسِي وَهُوَ مَغْنَايَ يُخْصِبُ"],["يُدْنِي بَعِيدًا وَالْمَنَالَ يُنِيلُهُ","فَأَفْضَلُ مَنْ يُعْلِي وَمَنْ قَدْ يُرَتِّبُ"],["صلَاةٌ وَتَسْلِيمٌ عَلَى خَيْرِ هَاشِمٍ","مَعَ الْآلِ طُرًّا ثُمَّ مَنْ كَانَ يَصْحَبُ"]]},{"t":"حرف الواو","v":[["وَلَمَّا جَفَانِي فِيكَ كُلُّ جَهُولِ","رَفَضْتُ بِدَوْرِي فِيكَ كُلَّ خَلِيلِ"],["وَصَيَّرْتُ طَهَ الْهَاشِيَّ مُؤَيِّدِي","وَذَاكَ أَنِيسِي بَلْـهَ كُلَّ زَمِيلِ"],["وَقَدْ حَاوَلُوا تَعْسًا لَهُمْ لِجَهَالَةٍ","ضرَارِي وَإِنِّي فِي جِوَارِ جَلِيلِ"],["وَقَدْ مَكَرُوا مَكْرًا وَرَبِّي بِفَضْلِهِ","أَبَادَهُمُ فَالُكُلُّ جِدُّ ذَلِيلِ"],["وَآبُوا حَيَارَى نَادِمِينَ أَذِلَّةً","وَأَبْقَى خَدِيمًا لِلْأَمِينِ رَسُولِي"],["وَقَدْ ضَرَّهُمْ فَقُرٌ وَذُلُّ وَفَاقَةٌ","وَعَارٌ وَخَوْفٌ عِنْدَ كُلِّ سَبِيلِ"],["وَإِنِّي فِي خَيْرٍ وَمَيْرٍ وَرِفْعَةٍ","وَأَمْنٍ وَإِيْمَنِ بِطَهَ مُنِيلِي"],["وَإِنْ أَعْمَلُوا فِي كُلَّ مَكْرٍ وَحِيلَةٍ","فَمَا ضَرَّنِي دَهْرِي أَقَلُّ قَلِيل"],["وَإِنْ وَعَدُوا أَوْ أَوْعَدُوا فَإِخَالُهُمْ","مَجَانِينَ لَمْ يُوفُوا وَلَوْ بِفَتِيلِ"],["وَإِنِّي بِرَبِّي قَدْ غَنِيتُ وَإِنَّنِي","بِعَيْنِي تَسَاوَى حَاتِمٌ بِبَخِيلِ"],["وَلِمْ لَا وَمَمْدُوحِي الْكَرِيمُ مُحَمَّدٌ","فَكُلُّ عَطًا مِنْ غَيْرِهِ كَضَئِيلِ"],["وَإِنِّي بِلَيْلِي بَعْدَ وَهْنٍ بِكَوْلَحْ","سما لِيَ شَوْقِي مَا دَرَيْتُ مَثِيلِي"],["وَلَمْ أَرَ شَيْئًا غَيْرَ وَجْهِ مُحَمَّدٍ","فَمَا غَيْرُ وَجْهِ الْهَاشِمِي بِجَمِيلِ"],["وَلَيْسَ بِتَجْسِيمِ الْمَعَانِي مُبَالِفًا","قَتِيلُ وِدَادٍ فِيهِ جِدُّ قَتِيلِ"],["وَأَجْمَلُ كُلِّ النَّاسِ حَقًّا مُحَمَّدٌ","وَكُلُّ فَتًى أَجْرَى لَهُ بِجَزِيلِ"],["لَهُ الْحُسْنُ وَالْإِحْسَانُ حَقًّا فَكُلُّنَا","بِظِلَّ وَرِيفِ مِنْ عَطَاهُ خَلِيلِ"],["عَلَيْكَ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","مُحِبُّكَ يَرْجُو مِنْكَ خَيْرَ مَقِيلِ"],["عَلَيْكَ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","أرِحْنِيَ مِنْ عِبْءٍ عَلَيَّ ثَقِيل"],["عَلَيْكَ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","بي النَّقْصُ مَهْمَا كُنْتَ عَيْنَ كَمِيل"],["عَلَيْهِ مَعَ الْآلِ الْكِرَامِ وَصَحْبِهِ","وَتَشْمَلُ أَزْوَاجًا وَكُلَّ قَبِيل"]]},{"t":"حرف الزاي","v":[["زَمَامِي بِكَفَّيْ خَاتِمِ الرُّسُلِ نَاصِرِي","مُحَمَّدٍ الْهَادِي الْوَرَى ذِي الْبَصَائِرِ"],["وَأَحْمَدُ طَهَ عَاقِبٌ وَمُحَمَّدٌ","بَشِيرٌ نَذِيرٌ مُصْطَفَى الْكَوْنِ حَاشِرِي"],["شَفِيعُ الْوَرَى مَاحِي الضَّلَالِ مُبَشِّرُ","الْعِبَادِ وَمَحْمُودُ الْمَقَامِ مُؤَازِرِي"],["فَيَشْفَعُ فِيمَا قَدْ جَنَيْتُ مُشَفَّعًا","فَكُنْ لِي شَفِيعًا فِي حَيَاتِي وَآخِرِي"],["صَفَا لِي وَقْتِي إِذْ خَلَوْتُ لِذِكْرِهِ","بكَوْلَخَ وَهْنًا نَامَ كُلُّ مُجَاوِرِي"],["طوَى لِي مَا بَيْنِي وَبَيْنَ حَبِيبِهِ","بسِرٍ مِنَ الْأَسْرَارِ حَقَّقَ خَاطِرِي"],["فَجَاوَرْتُ طَهَ الْهَاشِمِي بِكَوْلَحْ","وَقَدْ يَحْسَبُونِي فِي جِوَارِ الْكَوَافِرِ"],["جِوَارٌ بِهِ رَدَّ الْإِلَهُ مَخَافَتِي","وَكَيْدَ الْعِدَى إِذْ جَاءَنِي بِالْبَشَائِرِ"],["بِسِرٌ سَرَى مِنْ حَضْرَةِ الْقُدْسِ قَادَنِي","وَأَعْدَمَ مَوْجُودِي وَأَصْفَى سَرَائِرِي"],["بِيُمْنِ الْإِمَامِ الْهَاشِمِي وَذِكْرِهِ","وَهُو عُمْدَتِي فِي كُلِّ بَدْرٍ وَحَاضِرِي"],["فَمَنْ حَارَبَ الْعَبْدَ الْحَقِيرَ فَرَبُّنَا","يُبَشِّرُهُ بِالْوَيْلِ أَوْ بِالْخَسَائِرِ"],["فَسَائِلْ أَبَا جَمْلٍ وَفِرْعَوْنَ قَبْلَهُ","وَنَمْرُوذَ قَدْ حَازُوا جَمِيعَ الذَّخَائِرِ"],["طَغَوْا وَعَتَوْا عِنْدَ الْبِلادِ فَأُهْلِكُوا","بِأَنْوَاعِ خِزْيِ وَفْقَ تِلْكَ الْكَبَائِرِ"],["وَتِي سُنَّةُ اللَّهِ الْجَلِيلِ فَلَنْ تَرَى","تَبَدُّلَهَا فِي الْخَلْقِ دَهْرَ النَّهَارِرِ"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","فَتَقْضِي مُرَادِي مُسْتَقِي مِنْ وَظَاهِرِ"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","يَكُونُ حَبِيبِي قَائِدِي وَهُوَ جَابِرِي"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","وَتَرْفَعُ شَأْنِي فِي السِّنِينَ الْغَوَابِرِ"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","مَعَ الْآلِ وَالصَّحْبِ السَّرَاةِ الْأَكَابِرِ"]]},{"t":"حرف الحاء","v":[["حباءُ رَسُولِ اللَّهِ أَمَّ حِبَائِي","فَبَحْرِي مَلَاهُ الْهَاشِي وَإِنَائِي"],["حُرُوبُ الْعِدَى قَدْ رَدَّهُمْ وَكَفَاهُمُ","فَبَاؤُوا بِغَيْظُ حَاسِرِينَ وَرَائِي"],["حَرَامٌ عَلَى رَاعِي الْحِمَى مِثْلَ أَحْمَدٍ","يَضِلُّ عِقَالٌ عَنْهُ وَسْطَ عَرَاءِ"],["حَمَانِي وَأَعْلَانِي وَأَجْزَلَ نَيْلَهُ","وَانسَنِي إِذْ صَدَّ أَهْلُ قِلَائِي"],["حَفَاوَتُهُ تَأْبَى الطَّمُوحَ لِغَيْرِهِ","فَقَاصِدُهُ يُزْرِي مُوَيْهَ إِضَاءِ"],["حَبَانِي مُرَادِي وَالسَّخَاءُ سَجِيَّةٌ","لِطَهَ الْإِمَامِ الْهَاشِمِي مُنَائِي"],["وَإِنِّي مُحِبٌ شَاعِرٌ خَادِمٌ لَهُ","كفَانِي شُؤُونِي وَهُوَ زَادَ عَطَائِي"],["لَهُ كُلَّ وَقْتِ مَا بَقِيتُ مَحَبَّةً","مَدَائِحُ تُبْدِي لِلْأَمِينِ وَلَائِي"],["تَذَكَّرُهُ شُغْلِي وَأُنْسِي وَخِدْمَتِي","وَذِكْرُ الْمُقَفَّى فِي السِّقَامِ دَوَائِي"],["وَزَادِي وَمَرْكُوبِي وَسَيْفِي وَشَيْطَمِي","وَجَيْشِي وَدِرْعِي لَمْ أُبَلْ بِعِدَائِي"],["فَمَنْ رَاشَ نَحْوِي فَالْأَمِينُ بِدَوْرِهِ","يرِيشُ لَهُ فَلْيُنْذَرَنْ بِوَبَاءِ"],["وَذِكْرِي حُنَيْنٍ بَعْدَ بَدْرٍ وَخَنْدَقٍ","وَأُحْدٍ وَفَتْحِ لَا يُقِلُّ رَجَائِي"],["يَقِينِي يَقِينًا مُصْطَفَى الْكَوْنِ إِذْ صَفَا","وِدَادِي لَهُ إِذْ فِيهِ عَيْنُ بَقَائِي"],["فَنَيْتُ بِهِ بَعْدَ الْبَقَاءِ فَيَسْتَوِي","بَقَائِي بِطَهَ الْهَاشِمِي وَفَنَائِي"],["فَإِنْ دَهِشَ الْأَقْطَابُ يَوْمًا لِمَشْرَبٍ","أَقُدْهُمْ لِصَحْوِ بِاشْتِدَادِ رُوَائِي"],["فَأَشْرَبُ مِنْ صَحْوِ الْمَحَبَّةِ سَاقِيًا","فَلا السُّكْرُ يُلْهِي بَلْ أُدِيمُ سَقَائِي"],["بِيُمْنِ النَّبِيِّ الْهَاشِمِي الَّذِي مَتَى","تَنَفَّسَ فِي قَلْبِي اسْتَبَانَ ضِيَائِي"],["أَفَاضَ إِلَيَّ مِنْهُ حَقًّا وَإِنَّهُ","أَفَاضَ لِغَيْرِي مِنْ فُيُوضِ حِبَائِي"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","وَالٍ وَأَصْحَابِ بُحُورِ نَدَاءِ"]]},{"t":"حرف الطاء","v":[["طوَى لِي رَسُولُ اللَّهِ وَهُوَ مُشَبِّعِي","وَقَدْ نَالَنِي مَا كَانَ جِدَّ مُمَنَّعِ"],["طفَى كُلُّ نَارٍ أَوْقَدُوهَا عَدَاوَةً","لِحَادِمِهِ فَالْكُلُّ أَيُّ مُضَيَّع"],["طَبَانِي وِدَادُ الْمُنْحَمِنَّا وَقَادَنِي","غَرَامِي لَهُ وَالْخُلْقُ مِنْهُ مُشَجِعِي"],["طَبِيبٌ كَرِيمٌ رَاحِمٌ وَهُوَ نَافِعٌ","وَسِيلَةٌ كُلِّ النَّاسِ فِي كُلِّ مَوْقِع"],["طَوَائِفُهُ خَيْرُ الطَّوَائِفِ كُلِّهَا","بِهِمْ ضَاءَتِ الْأَرْجَاءُ فِي كُلِّ مَرْبَعِ"],["لَقَدْ هَاجَ شَوْقِي فِي الْبَلَابِلُ مَوْهِنًا","لَدَى جُوْسَ فِي قَوْمٍ رُقُودٍ وَهُجَعِ"],["فَشَخْصِي لَدَيْهِمْ وَالْفُؤَادُ بِطَيْبَةٍ","بِجِيرَانِ صِدْقٍ سَاجِدِينَ وَرُكَّعِ"],["أَلَا يَا رَسُولَ اللَّهِ جُدْ لِي بِنَظْرَةٍ","تَفُكُ بِهَا قَيْدِي بِتَيْهَاءَ بَلْقَعِ"],["وَتُلْحِقُنِي بِالسَّابِقِينَ عَلِمْتُهُمْ","أَبِي بِكْرِ الْأَعْلَى الْوَزِيرِ الْمُتَبَّعِ"],["كَذَا سَيِّدِ الْفَارُوقِ حِتِيَ مَنْ غَدَا","سِرَاجًا لَنَا وَسْطَ الْجِنَانِ السَّمَيْدَعِ"],["وَعُثْمَانَ ذِي النُّورَيْنِ وَاعِي كَلَامِهِ","وَجَامِعِهِ إِذْ لَاتَ حِينَ مُجَمَّع"],["وَكَالصِّنْوِ وَالصِّهْرِ الْمُفَخَّم بَابِهِ","عَلِي وَلِي الْحَقِّ حِصْنِي الْمُمَنَّعِ"],["وَطَلْحَةَ سَعْدٍ وَالزُّبَيْرِ سَعِيدِنَا","وَنَجْلِ جَرَاحٍ وَابْنِ عَوْفِ الْمُقَنَّعِ"],["وَحَمْزَةَ وَالْعَبَّاسِ وَاللَّيْثِ خَالِدٍ","أُوْلَئِكَ قَوْمِي إِنْ تَرَاهُم بِمَجْمَعِ"],["وَأَيُّ نَبِي جَاءَ مِثْلُ مُحَمَّدٍ","وَمَنْ حَازَ وَحْيَا مِثْلَ ذِكْرِكَ فَاصْدَعِ"],["فَمُوسَى كَلِيمٌ قَدْ سَقَى اللَّهُ قَوْمَهُ","بِهِ فَاضَ مَاءً مِنْ رُخَامٍ مُرَبَّع"],["وَلَيْسَ يُحَاكِي مَا أَرَانَا مُحَمَّدٌ","سَقَانَا بِمَاءٍ فَاضَ مِنْ بَيْنِ أَصْبُعِ"],["وَبَعْدَ انْفِلَاقِ الْبَحْرِ شَقَّ مُحَمَّدٌ","لَنَا قَمَرًا فَوْقَ الْهَوَاءِ الْمُرَفَّعِ"],["وَأَيُّ صِحَابِ مِثْلُ مَنْ قَدْ ذَكَرْتُهُمْ","فَلَمْ تَرَ عَيْنٌ شِبْهَ قَوْمِي بِمَوْضِعِ"],["فَمَا النَّقَبَاءُ الْمُصْطَفَوْنَ بِشِبْهِمْ","وَأَنْصَارُ عِيسَى دُونَ صَحْبِ الْمُشَفَّعِ"],["أَبَا الْقَاسِمِ الْمَاحِي الضَّلَالَ مُحَمَّدًا","أُحِبُّكَ حَقًّا وَالشُّهُودُ أَجَلْ مَعِي"],["عَلَى الْخَدِ دَمْعِي أَكْتُبُ الشِّعْرَ مَوْهِنًا","عَلَى الطَّرْسِ فِي حَالٍ تَرَاهُ مُوَجِعِ"],["فَمَا لَنَّ عَيْشِي فِي سِوَى سَرْدِ مَدْحِهِ","وَقَدْ شَابَ فَوْدِي وَهُوَ قَدْ عَزَّ مَرْجِعِي"],["عَلَيْكَ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","أَقَضَّتْ جِنَايَاتِي حَبِيبِيَ مَضْجَعِي"],["عَلَيْكَ صَلاةُ اللهِ ثُمَّ سَلَامُهُ","تُنِيرُ فُؤَادِي ثُمَّ عَيْنِي وَمَسْمَعِي"],["عَلَيْكَ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","فَكُنْ فِيْنَتِي مَهْمَا جَزِعْتُ وَمَفْزَعِي"],["عَلَيْكَ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","فَكُنْ لِي شَفِيعًا إِنْ طُرِحْتُ بِبَلْقَعِ"],["عَلَيْكَ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","قَدْ أَخْلَصْتُ حُتِي فِيكَ دُونَ تَصَنُّع"],["عَلَيْكَ صَلاةُ اللهِ ثُمَّ سَلَامُهُ","فَلَمْ أَرَ غَيْرَ الْهَاشِمِي لِيَ مَجْزَعِي"],["عَلَيْكَ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","وَالٍ وَصَحْبِ كُلِّ أَتْقَى وَأَوْرَع"]]},{"t":"حرف الياء","v":[["يُتِجُ تَشْمِيرُ الْحَجِيجِ وَيُسْعِفُ","عَلَى الْوَجْدِ وَالتَّبْيَامِ حَقًّا وَيُدْنِفُ"],["يَسِيرُ بِهِمْ فُلْكُ الْهَوَاءِ قَدْ أَصْبَحُوا","بِيُوفٍ وَأَمْسُوْا بِالنَّبِيِّ تَشَرَّفُوا"],["عَلَى سَاكِنِي سَلْعِ سَلَامِي فَإِنَّنِي","كَلِفْتُ بِهِمْ وَجْدًا وَإِنِّي أَنْصَفُ"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","يَكُونُ بِهَا لِي عِنْدَ أَحْمَدَ مَوْقِفُ"],["بِجُوتَ مَيَاكٍ قَدْ ذَكَرْتُكَ مَوْهِنَا","وَ قَدْ نَامَ كُلُّ النَّاسِ وَالْقَلْبُ يَرْجُفُ"],["يُؤَنِّسُنِي طِرْسِي وَحِبْرِي وَمِزْبَرِي","وَأَنْسُجُ مَدْحِي وَالدُّمُوعَ أَكَفْكِفُ"],["أُجَاوِرُ خَيْرَ النَّاسِ حَقًّا بِطَيْبَةٍ","طوَى لِي الْفَلَا إِنِّي لَدَيْهِ مُوَقَّفُ"],["طوى لِي الْقُرَى وَالْبِيدَ حَتَّى كَأَنَّمَا","دَنَا فَتَدَلَّى لِي وَلِي طَابَ مَوْقِفُ"],["يُخَيَّلُ لِي حَتَّى كَأَنِّي رَأَيْتُهُ","جِهَارًا وَخُبْنِي بِالْجِوَارِ مُنَظَّفُ"],["فَكَمْ قَلَّبَ الْهَادِي الضَّلَالَ هِدَايَةً","إِذِ الْبُطْلُ يُمْحَى حِينَ بِالْحَقِّ يُقْذَفُ"],["أَرَى مُوبِقَاتِ الْعَبْدِ تُمْسِي عَدِيمَةً","إِذَا يَلْفِتُ الْهَادِي إِلَيْهِ وَيَعْطِفُ"],["لَهُ خُطَّتَا لَوْلَاكَ سَلْ تُعْطَ وَاشْفَعَنْ","تُشَفَّعْ وَإِنِّي قُرْبَهُ أَتَلَطَّفُ"],["عَكَفْتُ عَلَى بَابِ النَّبِيِّ مُحَمَّدٍ","وَمَنْ فَاتَنِي لَمْ أُلْفَ مِنْ ذَاكَ أَأْسَفُ"],["إِذَا مَا صَفَا لِي الْمُنْحَمِنَّا فَإِنَّنِي","كَقَاصِدِ كَافُورٍ بَلْ أَعْلَى وَأَشْرَفُ"],["خَرِ فِي شِتَائِي الدَّهْرَ ذِكْرُ مُحَمَّدٍ","وَمَدْحُكَ عِنْدِي مَرْبَعٌ وَمُصَيَّفُ"],["وَنَوْمِي وَبَعْنِي فِي شُهُودِ نَبِيِّنَا","سَوَاءٌ فَلِلْأَغْيَارِ لَا أَتَشَوَّفُ"],["عَلَى كُلِّ حَالٍ لَا أَرَى غَيْرَ أَحْمَدٍ","جميلاً كَرِيمًا يُجْزِلُ النَّيْلَ يَعْطِفُ"],["وَعِيدُ عَدُوِّي لَمْ يُخِفْنِي وَوَعْدُهُ","سَرَابٌ بِقِيعَانٍ مَدَى الدَّهْرِ يُخْلِفُ"],["قَلَوْنِي وَكَادُوا بَلْ جَفَوْا وَتَقَوَّلُوا","وَلَا ضَيْرَ إِنِّي أَقْرَأُ الذِّكْرَ أَعْرِفُ"],["عَلَى غَيْرِ ذَنْبٍ غَيْرَ أَنَّ مُحَمَّدًا","وَأَتْبَاعَهُ سَهْمِي وَلَا أَتَعَسَّفُ"],["رَضِيتُ بِرَبِّي وَالْحَنِيفَةُ مَسْلَكِي","إِمَامِي رَسُولُ اللَّهِ لَا أَتَخَلَّفُ"],["دَلِيلِي رَسُولُ اللَّهِ وَالْبَيْتُ قِبْلَتِي","نَصُومُ وَبِالْبَيْتِ الْحَرَامِ نُطَوِّفُ"],["نُصَلِّي سُجُودًا رَاكِعِينَ وَإِنَّنَا","عَلَى ذَا دَرَجْنَا الدَّهْرَ لَا نَتَعَسَّفُ"],["وَلَسْنَا نُبَالِي بِالصَّلِيبِ فَلَا نَرَى","سِوَى خَالِقِ الْأَكْوَانِ يُعْطِي وَيُنْحِفُ"],["وَنَذْكُرُ مَوْلَانَا الْجَلِيلَ تَعَرُّضًا","لآلآئِهِ شُكْرًا وَلَا نَتَقَشَّفُ"],["يَمُوتُ بِغَيْظٍ مَنْ يُعِظُهُ فَإِنَّهُ","لوا الدِّينِ يَعْلُو سَرْمَدًا وَيُرَفْرِفُ"],["فَيَا رَبِّ فَاسْلُكْ بِي صِرَاطَ مُحَمَّدٍ","وَصَحْيِي وَأَوْلَادِي وَمَنْ يَتَحَنَّفُ"],["وَتَغْفِرُ لِي وَالْوَالِدَيْنِ وَهَبْ لَنَا","دُخُولَ جِنَانٍ لَا تَخَافُ وَنَأْسَفُ"],["وَهَبْ لِي مُرَادِي فِي إِقَامَةِ دِينِ مَنْ","نَفَى مَا سِوَى الْإِسْلَامِ فِي الْكَوْنِ يُعْرَفُ"],["أَمَوْلايَ هَذَا الشَّيْبُ وَالْعَيْبُ زَائِدٌ","وَحُقَّ لِعَيْبِي أَنَذَاكَ يُخَفَّفُ"],["وَإِنْ دَامَ هَذَا الْعَيْبُ وَالشَّيْبُ هَكَذَا","سَأَقْلَعُ شَيْبِي مِثْلَ غَيْرِي وَأَنْتِفُ"],["كَمَا قَدْ أُعْطِي بِالْعَمَائِمِ بَعْضَهَا","عَلَى أَنَّ عِلْمَ اللَّهِ لَا يَتَوَقَّفُ"],["صَلَاةٌ وَتَسْلِيمٌ عَلَى خَيْرِ هَاشِمٍ","وَآلٍ وَصَحْبِ أَرْشَدُونَا وَثَقَّفُوا"]]},{"t":"حرف الكاف","v":[["كَثِيبٌ وَلَمْ أَكْرَبْ لِضَيْقٍ وَلَا ضَنْكِ","وَلَكِنْ لِشَوْقِي لِلْحِجَازِ وَلِلنُّسْكِ"],["تنَادَى رِجَالٌ لِلْعَرُوضِ وَإِنَّنِي","عُقِلْتُ بِذَنْبِي هَلْ لِذَا الْقَيْدِ مِنْ فَكِ"],["لَئِنْ فَكَّنِي الْهَادِي وَأَدْنَى مَزَارَهُ","سَأُخْلِصُ نُسْكِي لِلْعَلِي رَافِعِ السَّمْكِ"],["سِوَى أَنَّنِي أَقْضِي لُبَانَةَ عَاشِقٍ","بِرَوْضَةِ خَيْرِ النَّاسِ أَضْحَكُ أَوْ أَبْكِي"],["أَرَانِي إِذَا مَا جِئْتُ يَوْمًا مُحَمَّدًا","سَيَجْبُرُ كَسْرِي طَارِدُ الشَّرِّ وَالشِّرْكِ"],["يَجُودُ بِعَوْدِي مُرْشِدَ الْكُلِّ نَائِبًا","عَنِ الْمُصْطَفَى مِنْ دُونِ لَبْسٍ وَلَا شَكٍّ"],["أَقُودُ إِلَى الرَّحْمَنِ قَوْمًا أَضَاعَهُمْ","صَنَادِيدُ فِي أَقْصَى الضَّلَالَةِ وَالشِّرْكِ"],["فَإِنْ لَمْ يُدَارِكْنِي وَقَرْنِي تَلَقَّتْ","مِنْ أَحْمَدَ وَا قَوْمًا مِنَ الْجَهْلِ وَالْإِفْكِ"],["عَسَى اللَّهُ أَنْ يَأْتِي بِفَتْحِ وَنُصْرَةٍ","يَصِيرُ عَدُوٌّ الدِّينِ فِي الصِّيقِ وَالضَّنْكِ"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","أَحُوزُ بِهَا رِضْوَانَ رَبِّي وَالْمَلْكِ"],["عَلَيْهِ صَلاةُ اللهِ ثُمَّ سَلَامُهُ","أَتُوبُ مِنْ أَعْمَالِي جَمِيعًا وَمِنْ نُسْكِي"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","فَتَقْبَلُ أَمْدَاحِي وَتَقْبَلُ مَنْ يَحْكِي"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","فَلا ضَرَّ صَحْبِي آخِرَ الدَّهْرِ مَا يُنْكِي"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","وَتَرْفَعُ أَوْلَادِي وَتُعْلِي بِهِمْ سَمَكِي"],["عَلَيْهِ صَلاةُ اللهِ ثُمَّ سَلَامُهُ","أَلُوكُ وَيَرْضَى الْهَاشِمِي حَامِدًا لَوْكِي"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","عُبَيْدُ بِلا تَقْوَى وَكَسْبٍ وَلَا نُسْكِ"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","نَعِيشُ عَلَى أَمْنٍ مِنَ الْهَتْكِ وَالْفَتْكِ"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","وَأَعْبُدُ حَقًّا مَالِكَ الْأَمْرِ وَالْمُلْكِ"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","رِضَى اللَّهِ عَنْ شَيْخِي أَبِي عَبْدِهِ بَنْكِي"],["عَلَيْهِ صَلاةُ اللهِ ثُمَّ سَلَامُهُ","مَدَى الدَّهْرِ حَوْكِي فِي الْأَمِينِ كَذَا سَبْكِي"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","وَالٍ وَصَحْبِ نَزَّهُوا الدِّينَ عَنْ إِفْكِ"]]},{"t":"حرف اللام","v":[["لَقَدْ عَادَنِي شَوْقِي الْمُبَرِّحُ مَا لِيَا","وَقَدْ نَامَ جَارَاتِي وَأُصْبِحُ وَاعِيَا"],["حَنِينًا إِلَى مَوْلَى الرِّسَالَةِ مَنْ غَدَا","شَفِيعَ الْوَرَى وَالْكُلُّ يَرْجُوهُ وَافِيَا"],["بَنُو الْبِضْعِ وَالْخَمْسِينَ هَلْ لِبْكَائِهِمْ","لشوْقٍ دَوْا كَلَا كَذَلِكَ مَا بِيَا"],["أَلَا فَاعْدُرُونِي أَوْ فَلُومُوا فَلَمْ أَكَدْ","أُمَيِّزُ بَيْنَ الْحَالَتَيْنِ لِحَالِيَا"],["وَمَنْ كَانَ يَدْرِي الْمُنْحَمِنَّا وَعَاقِبًا","يَرِقُ لِحَالَاتِي وَلَوْ كَانَ قَالِيَا"],["أَصِحْ لِإِشَارَاتِي فَإِنِّي لَمْ أَبُحْ","بِسِرٌ حَبِيبِي خَلَّ عَنْكَ سُؤَالِيَا"],["أُحِبُّ الْإِلَهَ الْحَقَّ عَيْنَ مُحَمَّدٍ","أَفَاضَ لَهُ مِنْهُ إِلَيْهِ مُدَانِيَا"],["فَسُبْحَانَ رَبِّي فَوْقَ حَضْرَةِ قُدْسِهِ","وَسُبْحَانَ رَبِّي مَا أَجَلَّ إِلَهِيَا"],["إِذَا مَا تَلَا التَّالِي صِفَاتِ نَبِيِّنَا","بِ وَالنَّجْمِ\" أَمْسَى لِلْحَقِيقَةِ دَارِيَا"],["قَدْ أَثْنَى عَلَيْهِ رَبُّنَا بِكَلامِهِ","فَمَاذَا عَسَى بَرْهَامُ يُصْبِحُ حَاكِيَا"],["فَعُولُنْ مَفَاعِلُنْ فَعُولُنْ مَفَاعِلُنْ","مَدَى الدَّهْرِ لَا يَأْتِي بِحَقِّكَ مَاحِيَا"],["وَلَكِنَّ مَدْحَ الْمَادِحِينَ تَشَفُعُ","فَيَشْفَعُ لِي طَهَ لِأَجْلِ مَقَالِيَا"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","يُقَرِّبُنِي خَيْرُ الْبَرِيَّةِ رَاضِيَا"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","ينَورُ أَقْطَارَ الْبِلادِ ثَنَائِيَا"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","وَالٍ وَأَصْحَابِ وَمَنْ جَاءَ تَالِيَا"]]},{"t":"حرف الميم","v":[["مُرَادِيَ عَيْنُ الْحَقِّ تَيْدَكَ لأَئِمِي","فَلَيْسَ سِوَى الذِّكْرِ الْحَكِيمِ بِعَاصِمِ"],["تَلاهُ الْفَتَى الْمَأْمُونُ مِنْ عِنْدِ رَبِّهِ","مِنِ امْلَاءِ جِبْرَائِيلَ أَكْبَرِ خَادِمٍ"],["فَجَاءَ بِهِ نُورًا دَعَانَا لِرَبِّهِ","وَأَبْلَغَنَا مَا فَاتَ كُلَّ الْعَوَالِمِ"],["وَصِرْنَا بِهِ خَيْرَ الْبَرَايَا وَإِنَّنَا","شُهُودٌ إِذَا يَقْضِي الْمُهَيْمِنُ رَاحِمِي"],["لَنَا شَاهِدٌ عَدْلٌ مُزَكَّى مُبَرَّزٌ","وَيَرْفَعُنَا فَوْقَ السُّهَا وَالنَّعَائِمِ"],["وَذَا الْمُنْحَمِنَّا مَلْجَأُ الْكُلِّ شَافِعًا","لِوَا الْحَمْدِ فِي كَفَّيْهِ هَلْ مِنْ مُزَاحِمٍ"],["فَأَنْشُدُ أَمْدَاحِي وَأَشْدُو بِذِكْرِهِ","جِهَارًا عَلَى رَغْمِ الْعَدُقِ الْمُسَاخِمِ"],["فَأَشْرَبُ مِنْ كَفِّ الْأَمِينِ وَإِنَّنِي","أُسَاقِي بِيُمْنِ الْهَاشِمِي مُلائِمِي"],["وَمَنْ قَالَ قَدْ أَضْلَلْتُ فَالْحَقُّ شَاهِدٌ","عَلَى أَنَّنِي مَا حِدْتُ عَنْ نَهْجِ هَاشِمِي"],["وَذَا الدِّينُ مَوْرُوتٌ بِعِلْمٍ فَلَمْ يَرِثُ","أَخُو الْجَهْلِ نِحْرِيرًا سَلِيلَ الْأَكَارِمِ"],["وَإِنْ ضَلَّلَ الْجُهَّالُ ذَا الْعِلْمِ وَالْهُدَى","فَتَفْسِيرُهُ : ذُو الْجَهْلِ لَيْسَ بِعَالِمِ"],["بکشبٍ يَكُونُ الْإِرْثُ عِنْدَ نَبِيِّنَا","عَلَيْهِ صَلَاةُ اللَّهِ عَدَّ الْعَوَالِمِ"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","وَالٍ وَأَصْحَابِ بُحُورِ الْخَضَارِمِ"]]},{"t":"حرف النون","v":[["نُقَلِّدُ طَهَ الْهَاشِمِي وَنُنْفِذُ","أَوَامِرَهُ فِي الْكَوْنِ وَالْكَوْنَ نُنْقِذُ"],["أَلَمْ تَدْرِ أَنَّ الْهَاشِمِيَّ مُسَامِرِي","وَمُقْتَبَسِي مَهمَا تَحَيَّرَ جِهْبِذُ"],["أَلَمْ تَدْرِ أَنَّ الْهَاشِمِي مُسَاعِدِي","إِذَا أَبْرَمُوا الْحِرْمَانَ يَوْمًا وَنَفَذُوا"],["أَلَمْ تَدْرِ أَنَّ الْهَاشِمِيَّ مُدَافِعُ","عَنِ الْعَبْدِ مَهْمَا قِيلَ فَارْمُوهُ وَانْبِذُوا"],["أَلَمْ تَدْرِ أَنَّ الْهَاشِمِي مُؤَتِدِي","إِذَا دَهِشَ الْأَقْطَابُ إِذْ قِيلَ فَانْفُذُوا"],["لَقَدْ فَازَ أَحْبَابِي جَنَوْا غَرْسَ حُبِّهِمْ","مَتَى قِيلَ بَرْهَامُ الْخَدِيمُ الْمُنَقِذُ"],["وَقَدْ قَالَ مَمْدُوحِي فَإِنِّي مُفَوِّضُ","أُمُورِي إِلَى بَرْهَامَ فَهُوَ الْمُنَفِّذُ"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","وَآلٍ وَصَحْبِ دَارَكُونِي وَأَنْقَذُوا"]]},{"t":"حرف الصاد","v":[["صَفَا لِيَ وَقْتِي وَهُوَ قَدْ طَابَ لِي أُنْسِي","بِذِكْرِ الْمُقَفَّى مَرْهَمِ الْقَلْبِ وَالنَّفْسِ"],["رَسُولٌ سَمَا فَوْقَ السَّمَاءِ وَإِنَّهُ","دَنَا فَتَدَلَّى وَهُوَ فِي حَضْرَةِ الْقُدْسِ"],["عَلَى حِينَ لَا عَبْدٌ وَلَا شَيْءٍ غَيْرُهُ","فَلَمْ يَبْقَ مِنْ مَعْنَى وَلَمْ يَبْقَ مِنْ حِسّ"],["وَذَلِكَ أَنَّ الْحَقَّ وَهُوَ إِلَهُنَا","هُوَ الْحَقُّ لَا تُلْفِي سِوَاهُ إِلَى الرَّمْسِ"],["سِوَى الْجَهْلِ وَالْوَهْمِ الْكَذُوبِ فَخَلِصِ","فُؤَادًا مِنَ الْأَغْيَارِ وَالْوَهْمِ وَالْحَدْسِ"],["وَأَيْنَ سِوَى الْقُدُّوسِ أَيْنَ سِوَاؤُهُ","دَعِ الْأَيْنَ وَابْنِ الْعِلْمَ مِنْ ذَلِكَ الْأُسِ"],["وَلَيْسَ يُرَى الْقُدُّوسُ بِالْعَيْنِ إِنَّمَا","بِعَيْنِ الْعَمَى وَالسَّحْقِ وَالْمَحْقِ وَالطَّمْسِ"],["فَتَسْكَرُ مَهْمَا قَدْ هَمَمْتَ وَلَمْ تَذُقُ","مُدَامًا وَلَا صَوْتًا سِوَى الرِّكْزِ وَالْهَمْسِ"],["وَإِنْ رَقَصَ السَّكْرَانُ أَوْ طَارَ مُنْشِدًا","فَذَلِكَ مِنْ وَجْدٍ نَقَدَّسَ مِنْ لَبْسِ"],["وَمَهْمَا تَحَدَّتْنَا لِسُكْرٍ فَعِنْدَنَا","عُلُومٌ تَعَالَتْ أَنْ تُقَيَّدَ فِي طِرْسِ"],["لِكُلِّ مَقَامٍ إِنْ دَرَيْتَ مَقَالَةٌ","فَلَيْسَا سَوَاءً عَاقِلٌ وَأَخُو مَسٌ"],["ضَلالٌ بِذَاتِ اللَّهِ عَيْنُ هِدَايَةٍ","فَإِيَّاكَ وَالنَّقْدَ الْمُؤَدِّي إِلَى الْبَأْسِ"],["فَيُنْصِفُ ذُو عِلْمٍ وَمَنْ هُوَ جَاهِلٌ","فَيُنْكِرُ شَيْئًا وَهُوَ أَوْضَحُ مِنْ شَمْسِ"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","وَالٍ وَصَحْبِ فِي الْحَقِيقَةِ هُمْ أُنْسِي"]]},{"t":"حرف العين","v":[["عَلَى طَيْبَةٍ دَارِ الْحَبِيبِ رِيَاضُ","جِنَانٍ فَلِلْأَقْطَابِ فِيهِ حِيَاضُ"],["يُقَدِّسُ فِيهِ الْعَبْدُ وَهُوَ مُقَرَّبٌ","لِرَبِّ الْبَرَايَا وَالْعُلُومُ تُفَاضُ"],["فَيَغْبِطُ أَمْلَاكُ الْمَجِيدِ مَقَامَ مَنْ","بِبَحْرٍ مِنَ الْأَنْوَارِ فِيهِ رِيَاضُ"],["فَرَوْضٌ أَرِيضٌ حَضْرَةٌ قُدُسِيَّةٌ","تَشَبَّهُ بِقَوْمٍ قَدْ غَشَوْهُ وَخَاضُوا"],["فَمَا لَذَّ عَيْشِي فِي رُبُوعِ سِوَائِهِ","وَقَدْ حَالَ بِيدٌ وَهْيَ جَيْرِ عِرَاضُ"],["عَلَى سَاكِنِي سَلْعِ سَلَامٌ مُكَرَّرْ","تُزَكَّى بِهِ نَفْسِي أَجَلْ وَتُرَاضُ"],["عَلَيْهِ مَعَ الْآلِ الْكِرَامِ وَصَحْبِهِ","لصحفِي وَوَجْهِي مِنْ سَنَاهُ بَيَاضُ"]]},{"t":"حرف الفاء","v":[["فَإِنَّ مَدِيحَ الْهَاشِمِي","وَجَيْشِي بِهِ أَغْزُو طِوَالَ الرِّمَاحِ"],["مَتَى عَسْكَرُوا أَوْ نَازَلُوا فَخَدِيمُهُ","يُرَدِّدُ رَبِّي فِي الْمَسَا وَالصَّبَاحِ"],["وَإِنِّي بِهِ أَغْرُو الْعِدَى وَأُبِيدُهُمْ","بِدُونِ رِجَالٍ أَوْ بِدُونِ سِلاح"],["يَخَافُونَ مِنِّي كُلَّ يَوْمٍ مَدَافِعًا","وَحَسْبِي دِفَاعُ اللَّهِ فِيهِ صَلَاحِي"],["إِذَا مَا أُنَاجِي جِيفَةٌ هَلَاكُهُمْ","بِدُونِ قِتَالٍ بَلْ بِدُونِ جِرَاحِ"],["لِمَنْ مُلْكُ هَذِي الْأَرْضِ يَوْمِي وَقَبْلَهُ","فَلِلْوَاحِدِ الْقَهَّارِ مِنْهُ نَجَاحِي"],["كفانِي كَفَانِي مَا بَقِيتُ فَلَا أَرَى","فَسَادًا صَلَاحًا بَلْ أُدِيمُ كِفَاحِي"],["فَإِنَّ فَلَاحَ الْعَالَمِينَ بِقَفْوِ مَنْ","قَدْ أَسْدَى لِمَنْ وَالْأَهُ كُلَّ فَلَاحٍ"],["بِهِ قَدْ عَلَتْ عُرْبُ الْبَسِيطَةِ بَعْدَمَا","أَذِلُّوا وَضِيمُوا تَحْتَ كُلِّ جَنَاحِ"],["بِهِ بَرَعُوا فِي الْعِلْمِ بَعْدَ جَمَالَةٍ","وَنَالُوا بُعَيْدَ الْخُسْرِ كُلَّ رَبَاحِ"],["وَقَدْ كَسَّرُوا كِسْرَى وَدَمَّرَ قَيْصَرًا","جُيُوشُهُمُ بِالْبِيضِ أَوْ بِالرِّمَاحِ"],["تَرَاهُمْ وَأَبْطَالُ الْبِلادِ تَخَالُهُمْ","مِنَ الْجِنِّ وَالْأَمْلاكِ بَيْنَ"],["فَلَمْ يَأْتِ رُوحٌ مِثْلُ رُوحِ مُحَمَّدٍ","غُدُوِّي بِذِكْرَاهُ وَفِيهِ رَوَاحِي"],["أَصِحْ لِقَوَافِي شَائِبِ الْقَوْدِ قَاصِرٍ","بِآيَاتِ حُبِّ فِي الْأَمِينِ صِحَاحِ"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","بِرَاحِ مَدِيجي السُّكْرُ دُونَ جُنَاحِ"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","مَدِيحُ الْإِمَامِ الْهَاشِمِي جَنَاحِي"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","وَذِكْرُ الْمُقَفَّى فِي الشُّؤُونِ نَجَاحِي"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","مُحَيَّاهُ أَنْسَانِي عُيُونَ مِلاح"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","وَالٍ وَأَصْحَابِ وَأَهْلِ فَلَاحٍ"]]},{"t":"حرف الضاد","v":[["ضَعِيفٌ ذَلِيلٌ فَاقِدُ الْحَوْلِ جَاوَزَا","حُدُودًا لِجَبَّارِ السَّمَاءِ وَبَارَزَا"],["نَهَى النَّاسَ عَنْ مَدْحِ النَّبِيِّ وَذِكْرِهِ","إِلَيْكَ تَضَرَّعْنَا لِتُخْزِي الْمُبَارِزَا"],["بِبَغْيِ وَعُدْوَانٍ نَهَى كُلَّ مُسْلِمٍ","تَجَمَّعَهُمْ إِلَّا لِلَهُو فَبَارِزَا"],["تَوَلَّ جَنَابِي وَاحْمِ كُلَّ أَحِبَّتِي","وَأَهْلِكُ عِدًا جَابُوا إِلَيْنَا الْمَفَاوِنَا"],["عَلَى أَحْمَدَ الْمُخْتَارِ مِنْ عِنْدِ رَبِّهِ","صَلَاةٌ وَتَسْلِيمٌ تُنِيلُ الْجَوَائِزَا"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","تُقَوِّي لَنَا ضِدَّ الْبُغَاةِ الْمَرَاكِرًا"],["عَلَيْهِ مَعَ الْآلِ الْكِرَامِ وَصَحْبِهِ","أَمَوْلَايَ حَقًّا بَارِزَنْ ثُمَّ نَاجِرًا"]]},{"t":"حرف القاف","v":[["قَدِ اسْتَوْجَبَ الشَّنَارَ وَالْعَارَ وَالْمَقْتَا","فَتَّى رَامَ فَصْلَ الْوَصْلِ أَوْ حَاوَلَ البَنَّا"],["فَإِنِّي مَنْ أَهْوَى وَحَقِّ صِفَاتِهِ","بِرَغْمِ حَسُودٍ أَوْ مُنَاوٍ لَنَا بَنَا"],["قَدْ أَحْبَبْتُهُ حَتَّى أَرَانِي كُنْتُهُ","وَرَبِّي لَمْ يَخْلُقُ مَكَانًا وَلَا وَقْتَا"],["فَجَاوَرْتُ طَهَ أَحْمَدَ البَدْرِ نَاصِرِي","وَحَاوَرَهُ شِعْرِي وَجَاوَرَنِي بَيْتًا"],["بَدَا لِي مُحَيَّاهُ حَبَانِي وَصَالَهُ","وَمَنْ نَالَ سِرَّ الْمُصْطَفَى أَكْثَرَ الصَّمْنَا"],["وَإِنِّي مَوْصُولٌ وَأَحْمَدُ عَالِمٌ","إِلَيَّ قُبَيْلَ الْكَوْنِ وَالْكَوْنُ مَا شَئًا"],["عَلَيْهِ صَلاةُ اللهِ ثُمَّ سَلَامُهُ","وَالٍ وَصَحْبِ عَمْرُوا الْوَقْتَ وَالْبَيْتَا"]]},{"t":"حرف الراء","v":[["رَفَعْتُ لِوَاءَ الدِّينِ بِالذِّكْرِ صَارِحًا","وَذِكْرِي وَوُدِّي كَانَ فِي الْقَلْبِ رَاسِحَا"],["فَيَا مَا أُحَيْلَى ذِكْرُ طَهَ مُحَمَّدٍ","رَسُولٍ أَتَى بِالذِّكْرِ لِلْغَيْرِ نَاسِخًا"],["أَلاَ اعْتَصِمُوا بِالْحَبْلِ حَبْلِ مُحَمَّدٍ","رجَالاً وَأَطْفَالاً نِسًا وَمَشَابِحًا"],["تَفُوقُوا رِجَالاً مُدْلِجِينَ قَدَ ادْمَنُوا","مَسِيرًا وَجَابُوا فَدْفَدًا وَسَرَابِخَا"],["بِخَيْرِ نَبِي جَاءَ مِنْ خَيْرِ مَالِكِ","بِبَرْزَخٌ أَقْطَابٍ قَدْ أَمْسَوْا بَرَازِخَا"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","تُوَاصِلُنِي مَا جُبْتُ حِسَّا فَرَاسِخَا"],["عَلَيْهِ صَلاةُ اللهِ ثُمَّ سَلَامُهُ","وَأَعْلُو بِهَادِي الْخَلْقِ ثُمَّ شَوَامِخَا"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","أَهُدُّ بِذِكْرَاهُ الْجِبَالَ الرَّوَاسِحَا"],["عَلَيْهِ مَعَ الْآلِ الْكِرَامِ وَصَحْبِهِ","وَكُلُّهُمُ بِالذِّكْرِ قَدْ كَانَ صَارِحًا"]]},{"t":"حرف السين","v":[["سَلامٌ عَلَى خَيْرِ الْبَرِيَّةِ مَنْ بَسَط","مَوَائِدَ دِينِ اللَّهِ فِي شَكْلِهِ الْوَسَطُ"],["دَعَانَا إِلَى صُنْعِ الْمَكَارِمِ وَالتَّقَى","وَسَوَّى صُفُوفَ الْمُسْلِمِينَ فَلَا شَطَط"],["تَجَنَّبْ جَمِيعَ الظَّلْمِ وَاعْفُ وَأَعْرِضَنْ","عَنِ الْجَهْلِ وَاللَّغْوِ الْمُشِينِ تَكُنْ وَسَط"],["إِذَا رُمْتَ أَنْ تَحْيَا كَبِيرًا وَبَعْدَ ذَا","تَصِيرُ سَعِيدًا لَنْ تُخَالِفَ ذَا النَّمَطِ"],["وَلا تَتَّكِلُ إِلَّا عَلَى اللَّهِ وَحْدَهُ","وَجَاهِدْ بِجِدٍ كَيْ تَكُونَ كَمَنْ فَرَطْ"],["وَرَاقِبْ إِلَهَ الْعَرْشِ جَلَّ جَلالُهُ","رَقِيبًا بَصِيرًا مَالِكَ الْأَمْرِ وَالْخِطَط"],["وَصَلِّ عَلَى خَيْرِ الْأَنَامِ مُحَمَّدٍ","لكي تُلْفَ مَلْحُوظًا لَدَيْهِ وَتُغْتَبَط"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","وَالٍ وَصَحْبِ قَدْ حَمَاهُمْ عَنِ الْغَلَط"]]},{"t":"حرف التاء","v":[["ترَانِي سَمِيرَ النَّجْمِ بِاللَّيْلِ حَافِظَا","وِدَادَ الْمُقَفَّى لِلْعُهُودِ مُحَافِظَا"],["عَلَى الْخَدِ دَمْعِي يَرْجُفُ الْقَلْبُ مَوْهِنَا","أُنَا شِدُ أَشْعَارَ الْمَحَبَّةِ لَأَفِظَا"],["ترى الشيبَ أَمْثَالِي سُجُودًا قَدْ أَخْلَصُوا","لدى الذِّكْرِ تُلْفِي الْكُلَّ لِلذِّكْرِ حَافِظَا"],["وَحَسْبِيَ مَدْحُ الْمُنْحَمِنَّا وَذِكْرُهُ","فَلَمْ أَلْتَفِتْ لِلْغَيْرِ دَهْرًا مُلَاحِظَا"],["شَفِيعَ الْوَرَى لَيْثَ الْعُرُوبَةِ مَرْكَرًا","لِشَرْعِ إِلَهِ الْعَرْشِ لِلْخَلْقِ وَاعِظَا"],["عَلَيْكَ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","وَرُحْتُ إِلَيْكَ مِثْلَ مَنْ رَاحَ قَارِضًا"],["عَلَيْكَ صَلاةُ اللهِ ثُمَّ سَلَامُهُ","وَالٍ وَصَحْبِ عَنْكَ لَأَقَوْا مَوَاعِظًا"]]},{"t":"حرف الثاء","v":[["ثِمَالُ الْبَرَايَا أَحْمَدٌ حُبُّهُ فَرْضُ","شُيُوحُ الْهُدَى أَوْصَوْا عَلَى ذَا وَقَدْ حَضُوا"],["فَمَا سَعِدَ الْمَاضُونَ إِلَّا بِحُبِّهِ","بِهِ سَعِدَ السُّودَانُ وَالْحُمْرُ وَالْبِيضُ"],["فَدَاعِي سُرُورِي أَنْ يُلِيتُ بِحُبِّهِ","وَزَادَ وِدَادِي قَبْلَ أَنْ يُخْلَقَ الْفَيْضُ"],["فَفَاضَ وَسَاقَانِي وَسَاقَى أَحِبَّتِي","وَغَيْرُهُمْ فِي غُلَّةٍ عَمَّهُمْ قَبْضُ"],["فَإِنْ نَافَسُوا أَوْ فَاخَرُوا فَفَخَارُنَا","وِدَادُ حَبِيبٍ مَدْحُهُ النَّفْلُ وَالْفَرْضُ"],["مُحَمَّدُ خَيْرُ الْعَلَمِينَ وَسِيلَتِي","أَعِيشُ بِمَدْحِي وَهُوَ لِي النَّقْدُ وَالْعَرْضُ"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","إِلَيْهِ الْتِجَائِي وَهُوَ لِي الْحِصْنُ إِنْ عَضُوا"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","بِهِ فَاقَ أَقْطَابَ الْبَرِيَّةِ لِي الْبَيْضُ"],["عَلَيْهِ مَعَ الْآلِ الْكِرَامِ وَصَحْبِهِ","جُيُوشُ الْعِدَى بِالْهَاشِمِي اللَّيْثِ قَدْ فُضُوا"]]},{"t":"حرف الخاء","v":[["خلا اللهَ لَا أَرْجُو سِوَاكَ وَلَوْ خُصِصْ","لِأَنِّي مَخْصُوصٌ وَأَنْتَ الَّذِي خَصَصْ"],["فَمَا فِي سِوَى رَبِّ الْبَرِيَّةِ مَطْمَعُ","وَأَنْتَ عَلَى كُلِّ الْبَرَايَا الَّذِي حَرَصْ"],["فَأَحْمَدُ بَابُ اللَّهِ وَالْقَصْدُ نَحْوَهُ","وَبَلَّغَنَا التَّنْزِيلَ مَا زَادَ مَا نَقَصْ"],["وَمَا نَامَ حَتَّى جَاءَنَا الدِّينُ كَامِلاً","وَلِلَّهِ حَمْدٌ مَا يَعُمُّ وَمَا يَخُصْ"],["لِرَبِّي عَلَيْهِ الْحَمْدُ رَبِّي وَإِنَّهُ","لَهُ الْحَمْدُ فِي هَادِي الْبَرِيَّةِ حِينَ خَصْ"],["لَهُ الْحَمْدُ فِي الْأُولَى وَالْأُخْرَى وَإِنَّهُ","لَهُ الْحَمْدُ فِي كُلِّ الشُّؤُونِ وَفِي الْقَصَصْ"],["تَنَوَّرْتُ أَسْرَارَ التَّجَلِّي بِغَيْبِهِ","وَلَسْتُ كَسَكْرَانٍ تَغَرَّدَ أَوْ رَقَصْ"],["وَلَمْ يَكُ فِي الْإِمْكَانِ أَبْدَعَ مِنْكَ يَا","مُحَمَّدُ خَيْرَ النَّاسِ مَنْ نُورُهُ خَلَصْ"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","تقينِي جَمِيعَ الشَّرِ وَالسُّقْمِ وَالْبَرَضِ"],["عَلَيْهِ مَعَ الْآلِ الْكِرَامِ وَصَحْبِهِ","صَلاةٌ وَتَسْلِيمٌ عُمُومًا وَمَا خَصَصْ"]]},{"t":"حرف الذال","v":[["ذَيَاكَ عُبَيْدٌ ظَلَّ لِلْمَدْحِ نَاسِحَا","يُرَجِيكَ بَابَ اللَّهِ لِلْكَرْبِ فَارِجَا"],["عَسَى فَرَجٌ يَأْتِي بِهِ اللَّهُ حِينَمَا","يُهَدِّدُ أَهْلَ الدِّينِ مَنْ كَانَ خَارِجَا"],["فَإِنْ تَلَّثُوا أَوْ أَشْرَكُوا فَنَصِيبُنَا","هُوَ الْحَقُّ وَالتَّوْحِيدُ بَلْهَ الْمُمَازِجَا"],["تَخَلَّصَ لِلتَّوْحِيدِ مَنْ قَالَ مُوقِنًا","هُوَ الْمَلِكُ الْحَقُّ الْمُقَدَّسُ سَاذَجَا"],["وَأَفْضَلُ خَلْقِ اللَّهِ طَهَ مُحَمَّدٌ","تَقَرَّبَ بِالتَّقْدِيسِ لِلَّهِ عَارِجَا"],["تَرَاهُ إِذَا لَذَّ الْمَنَامُ مُجَافِيًا","فِرَاشَ مَنَامٍ لِلْمَحَارِبِ وَالِجَا"],["دَنَا فَتَدَلَّى بِالسُّجُودِ تَذَلُّلاً","وَبِالْعِرِّ وَالتَّمْجِيدِ حَازَ الْمَعَارِجَا"],["فَعِزَّ بِذُلِّ أَكْسَبَ الصِّدُّ ضِدَّهُ","كَذَا بِامْتِحَانِ الْحَقِّ نِلْنَا الْمَخَارِجَا"],["خَرَجْنَا بِهِ مِنْ كُلِّ ضَيْقٍ وَكُرْبَةٍ","دَخَلْنَا مَفَازًا لَا نَرَى الدَّهْرَ مَأْرَجًا"],["يُتِجُ أَشْوَاقِي هِلَالُ رَبِيعِهِ","أُهِلَّ بِيُمْنِ لِلسُّرُورِ مُمَازِجَا"],["تَبَصَّرْ تَجِدْ أَنَّ الْبَلاءَ بِشَهْرِهِ","تلاشَى وَوَلَّى كَالسَّحَائِبِ دَارِجَا"],["وَذَلِكَ أَنَّ الرَّبَّ مِنْ فَضْلِ جُودِهِ","لَهُ نَفَحَاتٌ قَدْ تَفُوقُ التَّعَالُجَا"],["وَتَيْلِكَ خَيْرَاتُ النَّبِيِّ مُحَمَّدٍ","عَلَيْهِ صَلَاةٌ قَدْ تُنِيلُ الْحَوَائِجَا"],["عَلَيْهِ مَعَ الْآلِ الْكِرَامِ وَصَحْبِهِ","وَمَنْ يَصْطَفِي هَذِي الْحَنِيفَةَ نَاهِجَا"],["عَلَيْهِ مَدَى الْأَيَّامِ مَا قَالَ خَادِمٌ","ذَيَاكَ عُبَيْدٌ جَاءَ لِلْمَدْحِ نَاسِحَا"]]},{"t":"حرف الظاء","v":[["ظَمَائِي بِخَيْرِ الْهَاشِمِي الدَّهْرَ لَنْ يُرْوَى","وَقَدْ لَنَّ ذِكْرَاهُ لَكَالْمَنِّ وَالسَّلْوَى"],["ذَرِينِيَ دَعْدًا إِنَّ قَلْبِي لَنْ يَهْوَى","سِوَى أَحْمَدٍ مَاحِي الضَّلَالَاتِ وَالْبَلْوَى"],["ظَلَمْتُ إِذَا كَابَدْتُ حُبَّ سِوَائِهِ","وَطَهَ حَبَانِي نِلْتُ غَايَتِيَ الْقُصْوَى"],["وَهُو خَيْرُ خَلْقِ اللَّهِ خُلْقًا وَخِلْقَةً","لِوَا الْحَمْدِ فِي كَفَّيْهِ أَيْنَ لَهُ شَرْوَى"],["تَحَدَّيْتُ بِالْهَادِي الْعِبَادَ فَمَنْ لَهُ","رَسُولٌ كَمِثْلِ الْهَاشِمِي أَبِي الْأَضْوَا"],["أبي القَاسِمِ الْمَنْصُورِ بِاللَّهِ وَحْدَهُ","شَفِيعِي وَمَأْمُونِي الْمَكِي رَاكِبِ الْقَصْوَا"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","تقِينَا بِهَا الْبَأْسَ وَالضُّرَّ وَاللَّأْوَا"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","تَقِينَا جَمِيعَ الشَّرِ وَالْبَغْيَ وَاللَّغْوا"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","تُنِيلُ الْمُنَى لِلْعَبْدِ وَالْتَكْفِهِ الْبَلْوَى"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","تُسَجِّرُ لِي دَهْرِي وَتَحْفَظُ لِي الْمَثْوَى"],["عَلَيْهِ مَعَ الْآلِ الْكِرَامِ وَصَحْبِهِ","وَمَنْ سَلَكُوا نَهْجَ الْأَمِينِ وَمَنْ يَهْوَى"]]},{"t":"حرف الغين","v":[["غَنَائِمُ بِرٍ أَقْبَلَتْ فَلْتُبَالِغُوا","بِأَعْدَادِ إِخْلَاصِ تُصِبْكُمْ سَوَابِعُ"],["سَوَابِعُ الاَءِ بِبَطْنٍ وَظَاهِرٍ","وَيُتْحِفُهَا بَرَّ رَؤُوفٌ وَبَالِغُ"],["بِيُمْنِ حَبِيبِي خَاتِمِ الرُّسُلِ نَاصِرِي","مُحَمَّدُ فِي مَحْوِ الضَّلَالِ الْمُبَالِغُ"],["مُوَدِّدُ هَذَا الدِّينِ بِالْعَزْمِ وَالتَّقَى","وَقَدْ أَشْرَقَ الْأَرْجَا وَضَاءَ الْبَوَازِغُ"],["يُسَاعِدُهُ رَبُّ الْعِبَادِ وَإِنَّهُ","كَرِيمٌ وَهُوبٌ بَذْلُهُ الدَّهْرَ سَائِعُ"],["يُؤَيِّدُهُ رَبُّ الْعِبَادِ وَإِنَّهُ","لَتَبْتُ جَنَانٍ لِلْأَبَاطِيلِ دَامِعُ"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","أَتَاكَ كَثِيبٌ قَلْبُهُ الْيَوْمَ فَارِغُ"],["عَلَيْهِ صَلَاةُ اللَّهِ ثُمَّ سَلَامُهُ","وَهَلْ يُدْرِشكُ اضْلِيعُ فِي الشَّأْ صَالِعُ"],["عَلَيْهِ مَعَ الْآلِ الْكِرَامِ وَصَحْبِهِ","وَمَنْ تَابَعُوا نَهْجَ الْأَمِينِ وَبَالَغُوا"]]},{"t":"حرف الشين","v":[["شِفَائِي مَدِيحِي وَالطَّبِيبُ الْمُفَتِّشُ","مُحَمَّدُ مَنْ يَنْحُو الَّذِي قَدْ يُشَوِشُ"],["رَجَعْتُ بِهِ لِلَّهِ جَلَّ جَلالُهُ","وَقَلْبِي سَلِيمٌ وَالْأَمِينُ الْمُفَتِّشُ"],["شِتَائِي رَبِيعِي الدَّهْرَ سَرْدُ مَدِحِهِ","وَمَنْ حَالُهُ حَالِي فَقَدْ لَا يُشَوِّشُ"],["عَلَى أَحْمَدَ الْمُخْتَارِ مِنْ عِنْدِ رَبِّهِ","سَلامٌ مَدَى الْأَيَّامِ فِي الْكَوْنِ يُنْقَشُ"],["عَلَيْهِ مَعَ الْآلِ الْكِرَامِ وَصَحْبِهِ","وَمَنْ هَذَّبُوا الْأَخْلَاقَ حَقًّا وَفَتَّشُوا"]]}];
-const $=id=>document.getElementById(id),KEY='diwan-nur';
-let S={bg:'manuscript',font:'Alkalami',size:28,lh:2.2,pat:'none',po:.12,veil:93,skin:'',speed:3,at:null,lang:'ar'};
-try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)))}catch(e){}
+
+const $=id=>document.getElementById(id),KEY='diwan-nur-v2';
+const THEMES={
+  manuscript:'#f6f0e1',
+  parchment:'#efe3c6',
+  ivory:'#fbf3e3',
+  saffron:'#f8ebd2',
+  snow:'#ffffff',
+  teal:'#0b4f5c',
+  green:'#0e3b2e',
+  royal:'#14294f',
+  indigo:'#171d45',
+  dusk:'#33496b',
+  slate:'#1f2a33',
+  obsidian:'#101218',
+  night:'#000000'
+};
+const FONTS=[
+  ['Maghrebi Mabsut','مغربي'],
+  ['Alkalami','قلمي'],
+  ['Scheherazade New','شهرزاد'],
+  ['Amiri','أميري'],
+  ['Harmattan','هرمتان']
+];
+const T={
+  en:{index:'Index',chant:'Chant',read:'Read',play:'Play',pause:'Pause',cont:'Continue',verse:'verse',font:'Font',size:'Text size',lh:'Spacing',bg:'Theme',lang:'Language',speed:'Speed',prev:'Prev',next:'Next'},
+  ar:{index:'الفهرس',chant:'إنشاد',read:'قراءة',play:'تشغيل',pause:'إيقاف',cont:'متابعة',verse:'البيت',font:'الخط',size:'الحجم',lh:'التباعد',bg:'المظهر',lang:'اللغة',speed:'السرعة',prev:'السابق',next:'التالي'},
+  ha:{index:'Fihirisa',chant:'Rerawa',read:'Karatu',play:'Fara',pause:'Tsaya',cont:'Ci gaba',verse:'baiti',font:'Rubutu',size:'Girma',lh:'Tazara',bg:'Launi',lang:'Harshe',speed:'Gudu',prev:'Baya',next:'Gaba'}
+};
+
+let S={bg:'manuscript',font:'Maghrebi Mabsut',size:28,lh:2.2,speed:3,at:null,lang:'en'};
+try{
+  const saved=JSON.parse(localStorage.getItem(KEY));
+  if(saved)Object.assign(S,saved);
+}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
-const T={ar:{skin:"المظهر",veil:"صفاء لوح النص",curve:"أقواس",flora:"أزهار",rosette:"وريدات",trellis:"تعريشة",lace:"دانتيل",royal:"ملكي",dusk:"سماوي",ivory:"عاجي",snow:"ثلجي",index:'الفهرس',chant:'إنشاد',read:'قراءة',play:'▶ تشغيل',pause:'⏸ إيقاف',cont:'متابعة',verse:'البيت',font:'الخط',size:'حجم الخط',lh:'تباعد الأسطر',bg:'الخلفية',pat:'الزخرفة',po:'وضوح الزخرفة',lang:'اللغة',manuscript:'مخطوط',night:'ليل',indigo:'نيلي',green:'أخضر',teal:'فيروزي',none:'بلا',quad:'مشبك',rose:'وردة',star:'نجمة'},
-en:{skin:"Skin",veil:"Text panel solidity",curve:"Curves",flora:"Floral",rosette:"Rosettes",trellis:"Trellis",lace:"Lace",royal:"Royal",dusk:"Dusk",ivory:"Ivory",snow:"White",index:'Index',chant:'Chant',read:'Read',play:'▶ Play',pause:'⏸ Pause',cont:'Continue',verse:'verse',font:'Font',size:'Text size',lh:'Line spacing',bg:'Background',pat:'Pattern',po:'Pattern strength',lang:'Language',manuscript:'Manuscript',night:'Night',indigo:'Indigo',green:'Green',teal:'Teal',none:'None',quad:'Lattice',rose:'Rosette',star:'Star'},
-ha:{skin:"Kwalliya",veil:"Kaurin allon rubutu",curve:"Zobba",flora:"Furanni",rosette:"Fure-fure",trellis:"Lambu",lace:"Zare",royal:"Sarauta",dusk:"Maraice",ivory:"Hauren giwa",snow:"Fari",index:'Fihirisa',chant:'Rerawa',read:'Karatu',play:'▶ Fara',pause:'⏸ Tsaya',cont:'Ci gaba',verse:'baiti',font:'Rubutu',size:'Girman rubutu',lh:'Tazarar layi',bg:'Launi',pat:'Ado',po:'Ƙarfin ado',lang:'Harshe',manuscript:'Takarda',night:'Dare',indigo:'Shuni',green:'Kore',teal:'Shuɗi-kore',none:'Babu',quad:'Raga',rose:'Fure',star:'Tauraro'}};
-const t=k=>T[S.lang][k];
-let cur=-1,chant=false,playing=false,raf,last,acc=0,lock;
+const t=k=>T[S.lang][k]||T.en[k];
 const num=n=>S.lang=='ar'?n.toLocaleString('ar-EG'):n;
-function look(){const r=document.documentElement,c=r.style;r.dataset.bg=S.bg;c.setProperty('--font','"'+S.font+'"');c.setProperty('--size',S.size+'px');c.setProperty('--lh',S.lh);c.setProperty('--po',S.po);c.setProperty('--veil',S.veil+'%');document.body.dataset.pat=S.pat;
-document.querySelector('meta[name=theme-color]').content={manuscript:'#f6f0e1',night:'#000000',indigo:'#171d45',green:'#0e3b2e',teal:'#0b4f5c',royal:'#14294f',dusk:'#33496b',ivory:'#fbf3e3',snow:'#ffffff'}[S.bg]}
-function fit(){document.querySelectorAll('.v p').forEach(p=>{const s=p.firstChild;p.classList.remove('spill');s.style.fontSize='';const w=s.offsetWidth,a=p.clientWidth;if(w>a){if(a/w>=.8)s.style.fontSize=(a/w*.98)+'em';else p.classList.add('spill')}})}
-const btn=(x,a,on)=>`<button data-a="${a}"${on===undefined?'':` aria-pressed="${on}"`}>${x}</button>`;
+
+let cur=-1,chant=false,playing=false,raf,last,acc=0,lock,playId=0;
+
+function look(){
+  const r=document.documentElement,c=r.style;
+  r.dataset.bg=THEMES[S.bg]?S.bg:'manuscript';
+  c.setProperty('--font','"'+S.font+'","Alkalami",serif');
+  c.setProperty('--size',S.size+'px');
+  c.setProperty('--lh',S.lh);
+  const mc=document.querySelector('meta[name=theme-color]');
+  if(mc)mc.content=THEMES[r.dataset.bg];
+}
+
+function fit(){
+  document.querySelectorAll('.v p').forEach(p=>{
+    const s=p.firstChild;
+    if(!s)return;
+    p.classList.remove('spill');
+    s.style.fontSize='';
+    const w=s.offsetWidth,a=p.clientWidth;
+    if(a>0&&w>a){
+      if(a/w>=.8)s.style.fontSize=(a/w*.98)+'em';
+      else p.classList.add('spill');
+    }
+  });
+}
+
+function updateProgress(){
+  const fill=$('prog-fill'),pctEl=$('prog-pct');
+  if(cur<0){
+    const done=S.at&&D[S.at[0]]?Math.round((S.at[0]/D.length)*100):0;
+    fill.style.width=done+'%';
+    pctEl.textContent=done+'%';
+    return;
+  }
+  const h=document.documentElement.scrollHeight-innerHeight;
+  const pct=h>2?Math.min(100,Math.max(0,Math.round((scrollY/h)*100))):100;
+  fill.style.width=pct+'%';
+  pctEl.textContent=pct+'%';
+}
+
 const line=x=>`<p><span class="h">${x}</span></p>`;
+
 function draw(){
- const d=D[cur];
- $('head').innerHTML=d?`<div class="frame"><h2>${d.t}</h2></div>`:`<div class="frame"><h1>نُورُ الْحَقِّ فِي مَدْحِ الَّذِي جَاءَ بِالصِّدْقِ</h1><small>لشيخ الإسلام الحاج إبراهيم إنياس<br>ترتيب: محمد يس الأول أبو تراب محمد مجتبى الثاني محمد الفاتح تاسع عبد القادر، ويوسف آدم ١٤٤٣هـ</small></div>`;
- $('main').className=chant?'chant':'';
- $('main').innerHTML=d?d.v.map((v,i)=>`<div class="v${v[0].startsWith('عَلَيْ')?' ref':''}" id="v${i}">${v.map(line).join('')}<span class="n">﴿${num(i+1)}﴾</span></div>`).join('')
- :(S.at&&D[S.at[0]]?`<p>${btn(t('cont')+': '+D[S.at[0]].t+'، '+t('verse')+' '+num(S.at[1]+1),'resume')}</p>`:'')+`<div class="letters">${D.map((x,i)=>btn(x.t.replace('حرف ',''),'open'+i)).join('')}</div>`;
- bar();fit();
+  const d=D[cur];
+  $('head').innerHTML=d
+    ?`<div class="frame"><h2>${d.t}</h2></div>`
+    :`<div class="frame"><h1>نُورُ الْحَقِّ فِي مَدْحِ الَّذِي جَاءَ بِالصِّدْقِ</h1><small>لشيخ الإسلام الحاج إبراهيم إنياس<br>ترتيب: محمد يس الأول أبو تراب محمد مجتبى الثاني محمد الفاتح تاسع عبد القادر، ويوسف آدم ١٤٤٣هـ</small></div>`;
+  $('main').className=chant?'chant':'';
+  $('main').innerHTML=d
+    ?d.v.map((v,i)=>`<div class="v${v[0].startsWith('عَلَيْ')?' ref':''}" id="v${i}">${v.map(line).join('')}<span class="n">﴿${num(i+1)}﴾</span></div>`).join('')
+    :(S.at&&D[S.at[0]]?`<p><button class="resume-btn" data-a="resume">${t('cont')}: ${D[S.at[0]].t}، ${t('verse')} ${num(S.at[1]+1)}</button></p>`:'')
+     +`<div class="letters">${D.map((x,i)=>`<button class="l-btn" data-a="open${i}">${x.t.replace('حرف ','')}</button>`).join('')}</div>`;
+  fit();
+  updateProgress();
 }
-function bar(){
- let m='';
- if(cur>=0)m=(cur<D.length-1?btn('<span dir="ltr">›</span>','open'+(cur+1)):'')+btn(t('index'),'home')+(chant?btn(t(playing?'pause':'play'),'play')+btn('−','slow')+`<b style="align-self:center">${num(S.speed)}</b>`+btn('+','fast')+btn(t('read'),'mode'):btn(t('chant'),'mode'));
- $('bar').innerHTML=m+btn('Aa','panel')+(cur>0?btn('<span dir="ltr">‹</span>','open'+(cur-1)):'');
+
+const ICO={
+  home:'<svg viewBox="0 0 24 24"><path d="M3 10.5L12 3l9 7.5V21a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/></svg>',
+  prev:'<svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>',
+  next:'<svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>',
+  play:'<svg viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20 6 4"/></svg>',
+  pause:'<svg viewBox="0 0 24 24"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>',
+  chant:'<svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>',
+  read:'<svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg>',
+  font:'<svg viewBox="0 0 24 24"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg>',
+  size:'<svg viewBox="0 0 24 24"><text x="2" y="18" font-size="14" fill="currentColor" stroke="none">A</text><text x="12" y="18" font-size="18" fill="currentColor" stroke="none">A</text></svg>',
+  lh:'<svg viewBox="0 0 24 24"><line x1="10" y1="6" x2="21" y2="6"/><line x1="10" y1="12" x2="21" y2="12"/><line x1="10" y1="18" x2="21" y2="18"/><polyline points="4 8 6 6 8 8"/><polyline points="4 16 6 18 8 16"/><line x1="6" y1="6" x2="6" y2="18"/></svg>',
+  theme:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 000 18z" fill="currentColor"/></svg>',
+  globe:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 000 18M12 3a14 14 0 010 18"/></svg>'
+};
+
+function renderMenu(){
+  const navRow=cur>=0?`
+    <div class="m-row">
+      <div class="m-grid">
+        <button class="m-btn" data-a="home" title="${t('index')}">${ICO.home}<span>${t('index')}</span></button>
+        <button class="m-btn" data-a="open${cur-1}" ${cur<=0?'disabled style="opacity:.4"':''} title="${t('prev')}">${ICO.prev}</button>
+        <button class="m-btn" data-a="open${cur+1}" ${cur>=D.length-1?'disabled style="opacity:.4"':''} title="${t('next')}">${ICO.next}</button>
+        <button class="m-btn" data-a="mode" aria-pressed="${chant}" title="${t(chant?'read':'chant')}">${chant?ICO.read:ICO.chant}<span>${t(chant?'read':'chant')}</span></button>
+        ${chant?`<button class="m-btn" data-a="play" aria-pressed="${playing}" title="${t(playing?'pause':'play')}">${playing?ICO.pause:ICO.play}</button>`:''}
+      </div>
+    </div>`:'';
+
+  const speedRow=chant&&cur>=0?`
+    <div class="m-row">
+      <div class="m-lbl">${ICO.chant}<span>${t('speed')}</span></div>
+      <div class="m-range">
+        <input type="range" data-r="speed" min="1" max="10" step="1" value="${S.speed}">
+        <span class="m-val" id="v-speed">${S.speed}</span>
+      </div>
+    </div>`:'';
+
+  const fontRow=`
+    <div class="m-row">
+      <div class="m-lbl">${ICO.font}<span>${t('font')}</span></div>
+      <div class="m-grid">
+        ${FONTS.map(([f,short])=>`<button class="m-btn" data-a="font:${f}" aria-pressed="${S.font===f}" style="font-family:'${f}',serif;font-size:15px">${short}</button>`).join('')}
+      </div>
+    </div>`;
+
+  const sizeRow=`
+    <div class="m-row">
+      <div class="m-lbl">${ICO.size}<span>${t('size')}</span></div>
+      <div class="m-range">
+        <input type="range" data-r="size" min="20" max="48" step="1" value="${S.size}">
+        <span class="m-val" id="v-size">${S.size}px</span>
+      </div>
+    </div>`;
+
+  const lhRow=`
+    <div class="m-row">
+      <div class="m-lbl">${ICO.lh}<span>${t('lh')}</span></div>
+      <div class="m-range">
+        <input type="range" data-r="lh" min="1.6" max="3.0" step="0.1" value="${S.lh}">
+        <span class="m-val" id="v-lh">${Number(S.lh).toFixed(1)}</span>
+      </div>
+    </div>`;
+
+  const themeRow=`
+    <div class="m-row">
+      <div class="m-lbl">${ICO.theme}<span>${t('bg')}</span></div>
+      <div class="m-swatches">
+        ${Object.entries(THEMES).map(([k,hex])=>`<button class="swatch" data-a="bg:${k}" title="${k}" aria-label="${k}" aria-pressed="${S.bg===k}" style="background:${hex}"></button>`).join('')}
+      </div>
+    </div>`;
+
+  const langRow=`
+    <div class="m-row">
+      <div class="m-lbl">${ICO.globe}<span>${t('lang')}</span></div>
+      <div class="m-grid">
+        <button class="m-btn" data-a="lang:en" aria-pressed="${S.lang==='en'}">EN</button>
+        <button class="m-btn" data-a="lang:ar" aria-pressed="${S.lang==='ar'}">ع</button>
+        <button class="m-btn" data-a="lang:ha" aria-pressed="${S.lang==='ha'}">HA</button>
+      </div>
+    </div>`;
+
+  $('menu').innerHTML=navRow+speedRow+fontRow+sizeRow+lhRow+themeRow+langRow;
 }
-function panel(){
- const row=(key,list)=>`<b>${t(key=='lang'?'lang':key)}</b><div>${list.map(([k,n])=>btn(n,key+':'+k,S[key]==k)).join('')}</div>`;
- const rng=(k,a,b,s)=>`<b>${t(k)}</b><input type="range" id="${k}" min="${a}" max="${b}" step="${s}" value="${S[k]}">`;
- $('panel').dir=S.lang=='ar'?'rtl':'ltr';
- $('panel').innerHTML=row('lang',[['ar','العربية'],['en','English'],['ha','Hausa']])+row('font',['Alkalami','Scheherazade New','Amiri','Harmattan'].map(f=>[f,`<span style="font-family:'${f}'">بِسْمِ اللهِ</span><br><small>${f}</small>`]))+rng('size',22,48,1)+rng('lh',1.7,3,.1)+row('skin',[['curve','teal'],['flora','royal'],['rosette','dusk'],['trellis','ivory'],['lace','snow']].map(([p,b])=>[p,t(p)]))+row('bg',['manuscript','night','indigo','green','teal','royal','dusk','ivory','snow'].map(k=>[k,t(k)]))+row('pat',['none','quad','rose','star','curve','flora','rosette','trellis','lace'].map(k=>[k,t(k)]))+rng('po',.05,1,.05)+rng('veil',60,100,1);
+
+function setMenu(open){
+  const m=$('menu'),b=$('menu-btn');
+  m.hidden=!open;
+  b.setAttribute('aria-expanded',String(open));
+  if(open)renderMenu();
 }
-function stop(){playing=false;cancelAnimationFrame(raf);document.body.classList.remove('playing');lock&&lock.release().catch(()=>{});lock=null}
-function step(x){acc+=(x-(last||x))/1000*S.speed*8;last=x;if(acc>=1){scrollBy(0,Math.floor(acc));acc%=1}
- if(innerHeight+scrollY>=document.documentElement.scrollHeight-2){stop();bar();return}raf=requestAnimationFrame(step)}
-async function awake(){try{lock=await navigator.wakeLock.request('screen');if(!playing)lock.release()}catch(e){}}
-function play(){if(playing)stop();else{playing=true;last=0;document.body.classList.add('playing');awake();raf=requestAnimationFrame(step)}bar()}
-function go(i){if(i<0||i>=D.length)return;stop();cur=i;draw();scrollTo(0,0)}
-function seen(){const i=[...document.querySelectorAll('.v')].findIndex(v=>v.getBoundingClientRect().bottom>80);return Math.max(0,i)}
-document.addEventListener('click',e=>{
- const b=e.target.closest('[data-a]');
- if(!b){if(e.target.closest('#panel,#bar'))return;if(!$('panel').hidden){$('panel').hidden=true;return}
-  if(cur<0)return;const x=e.clientX/innerWidth;if(x>.75)go(cur+1);else if(x<.25)go(cur-1);else if(chant)play();save();return}
- const a=b.dataset.a;
- if(a.startsWith('open'))go(+a.slice(4));
- else if(a=='resume'){const[c,i]=S.at;cur=c;draw();$('v'+i).scrollIntoView()}
- else if(a=='home'){stop();cur=-1;chant=false;draw();scrollTo(0,0)}
- else if(a=='mode'){stop();const i=seen();chant=!chant;draw();$('v'+i).scrollIntoView({block:'center'})}
- else if(a=='play')play();
- else if(a=='slow'||a=='fast'){S.speed=Math.min(10,Math.max(1,S.speed+(a=='fast'?1:-1)));bar()}
- else if(a=='panel'){$('panel').hidden=!$('panel').hidden;panel()}
- else{const[k,v]=a.split(':');S[k]=v;if(k=='skin'){S.pat=v;S.bg={curve:'teal',flora:'royal',rosette:'dusk',trellis:'ivory',lace:'snow'}[v];S.po=v=='lace'?.5:1;S.veil=93}else if(k=='bg'||k=='pat')S.skin='';look();if(k=='skin')fit();if(k=='lang')draw();if(k=='font')document.fonts.load('28px "'+v+'"','بسم').then(fit);panel()}
- save();
+
+function stop(){
+  playing=false;
+  playId++;
+  cancelAnimationFrame(raf);
+  document.body.classList.remove('playing');
+  if(lock){lock.release().catch(()=>{});lock=null}
+}
+
+function step(x){
+  acc+=(x-(last||x))/1000*S.speed*8;
+  last=x;
+  if(acc>=1){scrollBy(0,Math.floor(acc));acc%=1}
+  updateProgress();
+  if(innerHeight+scrollY>=document.documentElement.scrollHeight-2){
+    stop();
+    if(!$('menu').hidden)renderMenu();
+    return;
+  }
+  raf=requestAnimationFrame(step);
+}
+
+async function awake(id){
+  try{
+    const wl=await navigator.wakeLock.request('screen');
+    if(!playing||id!==playId){wl.release().catch(()=>{});return}
+    lock=wl;
+  }catch(e){}
+}
+
+function play(){
+  if(playing)stop();
+  else{
+    playing=true;
+    last=0;
+    const id=++playId;
+    document.body.classList.add('playing');
+    awake(id);
+    raf=requestAnimationFrame(step);
+  }
+  if(!$('menu').hidden)renderMenu();
+}
+
+function go(i){
+  if(i<0||i>=D.length)return;
+  stop();
+  cur=i;
+  draw();
+  scrollTo(0,0);
+  if(!$('menu').hidden)renderMenu();
+}
+
+function seen(){
+  const i=[...document.querySelectorAll('.v')].findIndex(v=>v.getBoundingClientRect().bottom>80);
+  return Math.max(0,i);
+}
+
+$('menu-btn').addEventListener('click',e=>{
+  e.stopPropagation();
+  setMenu($('menu').hidden);
 });
-document.addEventListener('input',e=>{S[e.target.id]=+e.target.value;look();if(e.target.id=='size')fit();save()});
-let timer;addEventListener('scroll',()=>{clearTimeout(timer);if(cur<0)return;if(playing)S.at=[cur,seen()];timer=setTimeout(()=>{if(cur>=0){S.at=[cur,seen()];save()}},300)},{passive:true});
-document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing){stop();bar()}});
-addEventListener('resize',fit);document.fonts.addEventListener('loadingdone',fit);
-look();draw();
-</script></body></html>
+
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-a]');
+  if(b){
+    const a=b.dataset.a;
+    if(a.startsWith('open'))go(+a.slice(4));
+    else if(a==='resume'){
+      const[c,i]=S.at;
+      if(D[c]){
+        cur=c;draw();
+        const el=$('v'+i);
+        if(el)el.scrollIntoView();
+        updateProgress();
+      }
+    }
+    else if(a==='home'){stop();cur=-1;chant=false;draw();scrollTo(0,0);setMenu(false)}
+    else if(a==='mode'){
+      stop();
+      const i=seen();
+      chant=!chant;
+      draw();
+      const el=$('v'+i);
+      if(el)el.scrollIntoView({block:'center'});
+      renderMenu();
+    }
+    else if(a==='play')play();
+    else{
+      const idx=a.indexOf(':');
+      const k=a.slice(0,idx),v=a.slice(idx+1);
+      S[k]=v;
+      look();
+      if(k==='lang')draw();
+      if(k==='font'){
+        if(document.fonts&&document.fonts.load)document.fonts.load(S.size+'px "'+v+'"','بسم').then(fit);
+        else fit();
+      }
+      renderMenu();
+    }
+    save();
+    return;
+  }
+
+  // Click inside open menu (non-button) -> keep open
+  if(e.target.closest('#menu'))return;
+
+  // Tap outside open menu -> close and stay on page
+  if(!$('menu').hidden){setMenu(false);return}
+
+  // Side-tap navigation when reading a poem
+  if(cur<0)return;
+  const x=e.clientX/innerWidth;
+  if(x>.75)go(cur+1);
+  else if(x<.25)go(cur-1);
+  else if(chant)play();
+  save();
+});
+
+document.addEventListener('input',e=>{
+  const r=e.target.dataset&&e.target.dataset.r;
+  if(!r)return;
+  S[r]=+e.target.value;
+  look();
+  if(r==='size'){fit();const el=$('v-size');if(el)el.textContent=S.size+'px'}
+  else if(r==='lh'){const el=$('v-lh');if(el)el.textContent=Number(S.lh).toFixed(1)}
+  else if(r==='speed'){const el=$('v-speed');if(el)el.textContent=S.speed}
+  updateProgress();
+  save();
+});
+
+let timer;
+addEventListener('scroll',()=>{
+  updateProgress();
+  clearTimeout(timer);
+  if(cur<0)return;
+  if(playing)S.at=[cur,seen()];
+  timer=setTimeout(()=>{if(cur>=0){S.at=[cur,seen()];save()}},250);
+},{passive:true});
+
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing)stop()});
+addEventListener('resize',()=>{fit();updateProgress()});
+if(document.fonts&&document.fonts.addEventListener)document.fonts.addEventListener('loadingdone',fit);
+
+look();
+draw();
+</script>
+</body>
+</html>
