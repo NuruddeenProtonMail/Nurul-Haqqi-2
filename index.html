@@ -292,12 +292,12 @@ small{font-size:14px;opacity:.78;display:block;margin-top:4px;line-height:1.6}
   cursor:pointer;
 }
 
-.v{font-size:var(--size);line-height:var(--lh);padding:10px 0}
+.v{font-size:var(--size);line-height:var(--lh);padding:0}
 .v p{margin:0;white-space:nowrap}
 .v span.h{display:inline-block}
 .v p.spill{white-space:normal}
 .v p.spill .h{display:block;padding:0 10px}
-.n{color:var(--mark);font-size:17px;line-height:1;display:inline-block;margin-top:2px}
+.n{color:var(--mark);font-size:17px;line-height:1;display:block}
 /* Chant mode keeps the user's chosen font size; only highlights refrains */
 .chant .ref p:first-child{color:var(--mark)}
 
@@ -361,7 +361,7 @@ const T={
   ha:{index:'Fihirisa',chant:'Da’ira',read:'Karatu',play:'Fara',pause:'Tsaya',cont:'Ci gaba',verse:'baiti',font:'Rubutu',size:'Girma',lh:'Tazara',bg:'Launi',lang:'Harshe',speed:'Gudu',prev:'Baya',next:'Gaba'}
 };
 
-let S={bg:'manuscript',font:'Lateef',pattern:'none',size:42,lh:1.6,speed:3,at:null,lang:'en'};
+let S={bg:'manuscript',font:'Lateef',pattern:'none',size:44,lh:1.3,speed:3,at:null,lang:'en'};
 try{
   const saved=JSON.parse(localStorage.getItem(KEY));
   if(saved){Object.assign(S,saved);if(!saved.fontV)S.font='Lateef';}
@@ -635,6 +635,7 @@ document.addEventListener('click',e=>{
     else{
       const idx=a.indexOf(':');
       const k=a.slice(0,idx),v=a.slice(idx+1);
+      if(k==='font'&&(v==='Lateef')!==(S.font==='Lateef'))S.size=v==='Lateef'?44:33;
       S[k]=v;
       look();
       if(k==='lang')draw();
