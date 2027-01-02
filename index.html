@@ -314,6 +314,9 @@ h1{font-size:var(--size)!important}
 .l-title{line-height:1.15!important}
 .l-first{line-height:1.3!important}
 .l-badge{flex-basis:40px;height:40px}
+.about summary{cursor:pointer;list-style:none;padding:6px 0}
+.about p{font-size:14px;line-height:1.6;margin:8px 0;text-align:center}
+.about a{color:inherit}
 </style>
 </head>
 <body>
@@ -436,7 +439,7 @@ function draw(){
   const d=D[cur];
   $('head').innerHTML=d
     ?`<div class="frame"><h2>${d.t}</h2></div>`
-    :`<div class="frame"><h1>نُورُ الْحَقِّ فِي مَدْحِ الَّذِي جَاءَ بِالصِّدْقِ</h1><small>لشيخ الإسلام الحاج إبراهيم إنياس<br>ترتيب: محمد يس الأول أبو تراب محمد مجتبى الثاني محمد الفاتح تاسع عبد القادر، ويوسف آدم ١٤٤٣هـ</small></div>`;
+    :`<div class="frame"><h1>نُورُ الْحَقِّ فِي مَدْحِ الَّذِي جَاءَ بِالصِّدْقِ</h1><small>لشيخ الإسلام الحاج إبراهيم إنياس</small></div>`;
   $('main').className=chant?'chant':'';
   $('main').innerHTML=d
     ?d.v.map((v,i)=>`<div class="v${v[0].startsWith('عَلَيْ')?' ref':''}" id="v${i}">${v.map(line).join('')}<span class="n">﴿${num(i+1)}﴾</span></div>`).join('')
@@ -538,7 +541,15 @@ function renderMenu(){
       </div>
     </div>`;
 
-  $('menu').innerHTML=navRow+speedRow+fontRow+sizeRow+lhRow+themeRow+patternRow+langRow;
+  const aboutRow=`
+    <details class="m-row about">
+      <summary class="m-lbl">ⓘ <span>${({en:'About',ar:'حول التطبيق',ha:'Game da manhaja'})[S.lang]}</span></summary>
+      <p dir="rtl">ترتيب: محمد يس الأول أبو تراب محمد مجتبى الثاني محمد الفاتح تاسع عبد القادر، ويوسف آدم ١٤٤٣هـ</p>
+      <p dir="ltr">This app is developed at KayAce Graphics Ltd with compliments of Darika and Faidhah Association (DAFA) © 2027</p>
+      <p dir="ltr">Contact:<br><a href="tel:07084280836">0708 428 0836</a><br><a href="tel:07065100601">0706 510 0601</a><br><a href="tel:07038252152">0703 825 2152</a></p>
+    </details>`;
+
+  $('menu').innerHTML=navRow+speedRow+fontRow+sizeRow+lhRow+themeRow+patternRow+langRow+aboutRow;
 }
 
 function setMenu(open){
